@@ -1,0 +1,883 @@
+entity,key,value,value_type,ner_type,topic
+आसिफ़ अली,जन्म,4 फ़रवरी 1986तोडुपुज़ा,date,OTHER,entertainment
+आसिफ़ अली,नागरिकता,भारत,place,LOCATION,entertainment
+आसिफ़ अली,पेशा,"अभिनयशिल्पी, फिल्म अभिनेता, फ़िल्म निर्माता, टेलीविज़न अभिनेता",text,OTHER,entertainment
+आसिफ़ अली,धर्म,इस्लाम,text,OTHER,entertainment
+महाक्षय चक्रवर्ती,जन्म,"30 जुलाई 1984 (आयु 41)मुम्बई , भारत",date,OTHER,entertainment
+महाक्षय चक्रवर्ती,राष्ट्रीयता,भारतीय,text,OTHER,entertainment
+महाक्षय चक्रवर्ती,माता-पिता,मिथुन चक्रवर्तीयोगिता बाली,person,PERSON,entertainment
+महाक्षय चक्रवर्ती,पेशा,अभिनेता,text,OTHER,entertainment
+महाक्षय चक्रवर्ती,कार्यकाल,2008-वर्त्तमान,text,OTHER,entertainment
+मिथुन चक्रवर्ती,चुनाव-क्षेत्र,पश्चिम बंगाल,place,LOCATION,entertainment
+मिथुन चक्रवर्ती,जन्म,"16 जून 1950 (आयु 75)कोलकाता, पश्चिम बंगाल, भारत",date,OTHER,entertainment
+मिथुन चक्रवर्ती,जन्म का नाम,गौरांग चक्रवर्ती,person,PERSON,entertainment
+मिथुन चक्रवर्ती,राष्ट्रीयता,भारतीय,text,OTHER,entertainment
+मिथुन चक्रवर्ती,राजनीतिक दल,भारतीय जनता पार्टी (2021वर्तमान) सर्वभारतीय तृणमूल कांग्रेस (2013-16),organization,ORGANIZATION,entertainment
+मिथुन चक्रवर्ती,अन्य राजनीतिकसंबद्धताऐं,भारतीय कम्युनिस्ट पार्टी,organization,ORGANIZATION,entertainment
+मिथुन चक्रवर्ती,जीवन संगी,योगिता बाली (वि॰ 1979),person,PERSON,entertainment
+मिथुन चक्रवर्ती,बच्चे,"4, समेत महाक्षय चक्रवर्ती नमाशी चक्रवर्ती दिशानी चक्रवर्ती",text,OTHER,entertainment
+वीरू देवगन,जन्म,"अमृतसर, पंजाब, ब्रिटिश भारत",place,LOCATION,entertainment
+वीरू देवगन,मौत,"मई 27, 2019मुम्बई, भारत",date,OTHER,entertainment
+वीरू देवगन,पेशा,"निर्देशक, एक्शन कॉरियोग्राफर",text,OTHER,entertainment
+वीरू देवगन,जीवनसाथी,वीणा देवगन (वि.1968),person,PERSON,entertainment
+वीरू देवगन,बच्चे,"4; inc. अजय, अनिल, नीलम देवगन और कविता देवगन",person,PERSON,entertainment
+वीरू देवगन,संबंधी,देवगन परिवार,person,PERSON,entertainment
+ऋत्विक घटक,जन्म,"4 नवम्बर 1925ढाका, पूर्वी बंगाल (वर्तमान बांग्लादेश)",date,OTHER,entertainment
+ऋत्विक घटक,व्यवसाय,फ़िल्म लेखक एवं निर्माता,text,OTHER,entertainment
+ऋत्विक घटक,मृत्यु,"6 फ़रवरी 1976 (उम्र 50 वर्ष)कोलकाता, भारत",date,OTHER,entertainment
+करन सिंह ग्रोवर,जन्म,"23 फ़रवरी १९८२ (आयु 44)दिल्ली, भारत",date,OTHER,entertainment
+करन सिंह ग्रोवर,आवास,"मुंबई, भारत",place,LOCATION,entertainment
+करन सिंह ग्रोवर,राष्ट्रीयता,भारतीय,text,OTHER,entertainment
+करन सिंह ग्रोवर,जीवनसाथी,बिपाशा बसु (२०१६-वर्तमान),person,PERSON,entertainment
+करन सिंह ग्रोवर,पेशा,"मॉडल, अभिनेता,",text,OTHER,entertainment
+करन सिंह ग्रोवर,प्रसिद्धि का कारण,दिल मिल गएक़ुबूल हैकसौटी जिदंगी केहेट स्टोरी ३,text,OTHER,entertainment
+करन सिंह ग्रोवर,संबंधी,जस्करन सिंह (चचेरा भाई),person,PERSON,entertainment
+कमल हासन,जन्म,7 नवम्बर 1954परमाकुदी,date,OTHER,entertainment
+कमल हासन,नागरिकता,भारत,place,LOCATION,entertainment
+कमल हासन,शिक्षा,हिंदू हायर सेकेंडरी स्कूल,organization,ORGANIZATION,entertainment
+कमल हासन,धर्म,"नास्तिकता, ईसाई धर्म, हिन्दू धर्म",text,OTHER,entertainment
+कमल हासन,जीवनसाथी,"वाणी गणपति, सारिका",person,PERSON,entertainment
+कमल हासन,बच्चे,"श्रुति हासन, अक्षरा हासन",person,PERSON,entertainment
+राम कपूर,जन्म,"मुंबई, महाराष्ट्र, भारत",place,LOCATION,entertainment
+राम कपूर,पेशा,अभिनेता,text,OTHER,entertainment
+राम कपूर,जीवनसाथी,गौतमी कपूर (2003 - अब तक),person,PERSON,entertainment
+राम कपूर,कार्यकाल,1997 - अब तक,text,OTHER,entertainment
+नील नितिन मुकेश,जन्म,15 जनवरी 1982मुम्बई,date,OTHER,entertainment
+नील नितिन मुकेश,नागरिकता,भारत,place,LOCATION,entertainment
+नील नितिन मुकेश,पेशा,अभिनयशिल्पी,text,OTHER,entertainment
+नील नितिन मुकेश,माता-पिता,नितिन मुकेश,person,PERSON,entertainment
+जॉय मुखर्जी,जन्म,24 फ़रवरी 1939झाँसी,date,OTHER,entertainment
+जॉय मुखर्जी,मौत की वजह,प्राकृतिक मृत्यु रोग,text,OTHER,entertainment
+जॉय मुखर्जी,आवास,मुम्बई,place,LOCATION,entertainment
+जॉय मुखर्जी,मौत,9 मार्च 2012 मुम्बई,date,OTHER,entertainment
+जॉय मुखर्जी,नागरिकता,"ब्रिटिश राज, भारत, भारतीय अधिराज्य",place,LOCATION,entertainment
+जॉय मुखर्जी,पेशा,"फ़िल्म निर्देशक, अभिनयशिल्पी, फ़िल्म निर्माता",text,OTHER,entertainment
+प्रदीप रावत,जन्म,"21 जनवरी 1952 (आयु 74)जबलपुर, मध्य प्रदेश, भारत",date,OTHER,entertainment
+प्रदीप रावत,पेशा,अभिनेता,text,OTHER,entertainment
+प्रदीप रावत,कार्यकाल,1983-वर्तमान,text,OTHER,entertainment
+प्रदीप रावत,ऊँचाई,1.78 मी,text,OTHER,entertainment
+पृथ्वीराज सुकुमारन,जन्म,"16 अक्टूबर 1982 (आयु 43)तिरुवनंतपुरम, केरल, भारत",date,OTHER,entertainment
+पृथ्वीराज सुकुमारन,उपनाम,"राजु, पृथ्वी",place,LOCATION,entertainment
+पृथ्वीराज सुकुमारन,शिक्षा की जगह,तस्मानिया विश्वविद्यालय,organization,ORGANIZATION,entertainment
+पृथ्वीराज सुकुमारन,पेशा,अभिनेतानिर्देशकनिर्मातापार्श्व गायक,text,OTHER,entertainment
+पृथ्वीराज सुकुमारन,जीवनसाथी,सुप्रिया मेनन (वि॰ 2011),person,PERSON,entertainment
+पृथ्वीराज सुकुमारन,कार्यकाल,2002-अब तक,text,OTHER,entertainment
+पृथ्वीराज सुकुमारन,माता-पिता,सुकुमारन (पिता)मल्लिका सुकुमारन (माता),person,PERSON,entertainment
+पृथ्वीराज सुकुमारन,संबंधी,इंद्रजीत सुकुमारन (भाई)पूर्णिमा इंद्रजीत (भाभी)प्राथना इंद्रजीत (भतीजी),person,PERSON,entertainment
+कुशाल टंडन,जन्म,"लखनऊ, भारत",place,LOCATION,entertainment
+कुशाल टंडन,राष्ट्रीयता,भारतीय,text,OTHER,entertainment
+कुशाल टंडन,साथी,गौहर खान (२०१३-२०१५),person,PERSON,entertainment
+कुशाल टंडन,पेशा,"अभिनेता, मॉडल",text,OTHER,entertainment
+कुशाल टंडन,कार्यकाल,२००५-वर्तमान,text,OTHER,entertainment
+कुशाल टंडन,धर्म,हिन्दू,text,OTHER,entertainment
+कुशाल टंडन,संबंधी,लालजी टंडन (दादा),person,PERSON,entertainment
+विजय (अभिनेता),आलमा माटर,"लयला कॉलेज, चेन्नई",organization,ORGANIZATION,entertainment
+विजय (अभिनेता),पेशा,अभिनयनित्यगायक,text,OTHER,entertainment
+विजय (अभिनेता),जीवनसाथी,Sangeetha Sornalingam (वि॰ 1999),person,PERSON,entertainment
+विजय (अभिनेता),कार्यकाल,1984 - 1988 (child actor)1992 - वर्तमान (lead actor),text,OTHER,entertainment
+विजय (अभिनेता),माता-पिता,एच. ए. चंद्रशेखर (पिता)शोभा चंद्रशेखर (माता),person,PERSON,entertainment
+विजय (अभिनेता),रिश्तेदार,देखें चंद्रशेखर का परिवार,person,PERSON,entertainment
+अंगद बेदी,जन्म,"6 फ़रवरी 1983 (आयु 43)दिल्ली, भारत",date,OTHER,entertainment
+अंगद बेदी,पेशा,"मॉडल, अभिनेता",text,OTHER,entertainment
+अंगद बेदी,माता-पिता,बिशन सिंह बेदी,person,PERSON,entertainment
+अंगद बेदी,कार्यकाल,2004-वर्तमान,text,OTHER,entertainment
+अक्षय कुमार,जन्म,"राजीव हरी ओम भाटिया9 सितम्बर 1967 (आयु 58)अमृतसर, पंजाब, भारत",date,OTHER,entertainment
+अक्षय कुमार,राष्ट्रीयता,भारत,place,LOCATION,entertainment
+अक्षय कुमार,पेशा,फिल्म अभिनेता,text,OTHER,entertainment
+अक्षय कुमार,जीवनसाथी,ट्विंकल खन्ना (2001 - वर्तमान),person,PERSON,entertainment
+अक्षय कुमार,नागरिकता,भारत (1967-2011; 2023 - वर्तमान)कनाडा (2011-2023),place,LOCATION,entertainment
+अक्षय कुमार,कार्यकाल,1991 - वर्तमान,text,OTHER,entertainment
+अक्षय कुमार,ऊंचाई,5 फीट 11 इंच (1.80 मी॰),text,OTHER,entertainment
+अक्षय कुमार,पुरस्कार,सर्वश्रेष्ठ खलनायक२००२ अजनबी सर्वश्रेष्ठ हास्य अभिनेता२००५ गरम मसाला,text,OTHER,entertainment
+अखिल अय्यर,जन्म,"3 अक्टूबर 1987 (आयु 38)बंगलौर, भारत",date,OTHER,entertainment
+अखिल अय्यर,पेशा,अभिनेता,text,OTHER,entertainment
+अखिल अय्यर,कार्यकाल,2013-वर्तमान,text,OTHER,entertainment
+अण्णा सालुंके,राष्ट्रीयता,भारतीय,text,OTHER,entertainment
+अण्णा सालुंके,कार्यकाल,१९१३ - १९३१,numeric,OTHER,entertainment
+अण्णा सालुंके,पेशा,"अभिनेता / अभिनेत्री, छायाकार",text,OTHER,entertainment
+अतुल अग्निहोत्री,जन्म,"8 जुलाई 1970 (आयु 55)दिल्ली, भारत",date,OTHER,entertainment
+अतुल अग्निहोत्री,राष्ट्रीयता,भारतीय,text,OTHER,entertainment
+अतुल अग्निहोत्री,जीवनसाथी,अलविरा खान अग्निहोत्री (वि॰ 1996),person,PERSON,entertainment
+अतुल अग्निहोत्री,पेशा,"निर्माता, निर्देशक, अभिनेता",text,OTHER,entertainment
+अतुल अग्निहोत्री,कार्यकाल,"1983, 1993-वर्तमान",text,OTHER,entertainment
+अध्ययन सुमन,जन्म,"13 जनवरी 1988 (आयु 38)पटना, बिहार, भारत",date,OTHER,entertainment
+अध्ययन सुमन,पेशा,अभिनेता,text,OTHER,entertainment
+अध्ययन सुमन,कार्यकाल,2008 - वर्तमान,text,OTHER,entertainment
+अनंग देसाई,जन्म,"4 मई 1953 (आयु 72)अहमदाबाद, भारत",date,OTHER,entertainment
+अनंग देसाई,राष्ट्रीयता,भारतीय,text,OTHER,entertainment
+अनंग देसाई,पेशा,अभिनेता,text,OTHER,entertainment
+अनुपम श्याम,जन्म,"अनुपम श्याम ओझा20 सितम्बर 1957प्रतापगढ़ , भारत",date,OTHER,entertainment
+अनुपम श्याम,आवास,"मुम्बई, भारत",place,LOCATION,entertainment
+अनुपम श्याम,पेशा,अभिनेता,text,OTHER,entertainment
+अनुपम श्याम,कार्यकाल,१९९३ -२०२१,numeric,OTHER,entertainment
+अनुपम श्याम,मौत,"8 अगस्त 2021 (उम्र 63 वर्ष)लाइफ लाइन हॉस्पिटल, मुम्बई",date,OTHER,entertainment
+जॉन अब्राहम,जन्म,"17 दिसम्बर 1972 (आयु 53)केलिकट, केरल, भारत",date,OTHER,entertainment
+जॉन अब्राहम,राष्ट्रीयता,भारतीय,text,OTHER,entertainment
+जॉन अब्राहम,जीवनसाथी,प्रिया रुंचाल (2014-अब तक),person,PERSON,entertainment
+जॉन अब्राहम,पेशा,"अभिनेता, फ़िल्म निर्माता, मॉडल",text,OTHER,entertainment
+जॉन अब्राहम,कार्यकाल,1997-वर्तमान,text,OTHER,entertainment
+जॉन अब्राहम,धर्म,अज्ञेय,text,OTHER,entertainment
+जॉन अब्राहम,साथी,बिपाशा बसु (2002-2012),person,PERSON,entertainment
+जॉन अब्राहम,माता-पिता,अब्राहम जॉन और फ़िरोज़ा ईरानी,person,PERSON,entertainment
+अभिषेक बच्चन,जन्म,"अभिषेक बच्चन5 फ़रवरी 1976 (आयु 50)मुंबई, महाराष्ट्र, भारत",date,OTHER,entertainment
+अभिषेक बच्चन,शिक्षा की जगह,बोस्टन विश्वविद्यालय,organization,ORGANIZATION,entertainment
+अभिषेक बच्चन,पेशा,"अभिनेता, निर्माता",text,OTHER,entertainment
+अभिषेक बच्चन,जीवनसाथी,ऐश्वर्या राय (वि॰ 2007),person,PERSON,entertainment
+अभिषेक बच्चन,कार्यकाल,२०००-वर्तमान,text,OTHER,entertainment
+अभिषेक बच्चन,बच्चे,आराध्या बच्चन,person,PERSON,entertainment
+अभिषेक बच्चन,माता-पिता,अमिताभ बच्चनजया बच्चन,person,PERSON,entertainment
+अमिताभ बच्चन,जन्म,11 अक्टूबर 1942प्रयागराज,date,OTHER,entertainment
+अमिताभ बच्चन,आवास,मुम्बई,place,LOCATION,entertainment
+अमिताभ बच्चन,शिक्षा,किरोड़ीमल कालेज,organization,ORGANIZATION,entertainment
+अमिताभ बच्चन,पेशा,"फिल्म अभिनेता, फ़िल्म निर्माता, गायक, टेलीविज़न अभिनेता, अभिनयशिल्पी, लेखक",text,OTHER,entertainment
+अमिताभ बच्चन,जीवनसाथी,जया बच्चन,person,PERSON,entertainment
+अमिताभ बच्चन,नागरिकता,भारत,place,LOCATION,entertainment
+अमिताभ बच्चन,कुल दौलत,"470,000,000 अमेरिकी डॉलर",text,OTHER,entertainment
+अमिताभ बच्चन,ऊंचाई,1.88 मान,text,OTHER,entertainment
+अयूब ख़ान (अभिनेता),जन्म,"23 फ़रवरी 1969 (आयु 57)मुम्बई ,भारत",date,OTHER,entertainment
+अयूब ख़ान (अभिनेता),पेशा,अभिनेता,text,OTHER,entertainment
+अयूब ख़ान (अभिनेता),जीवनसाथी,निहारिका ख़ान,person,PERSON,entertainment
+अयूब ख़ान (अभिनेता),बच्चे,तहुरा / ज़ोहरा,place,LOCATION,entertainment
+अयूब ख़ान (अभिनेता),कार्यकाल,1992-वर्तमान,text,OTHER,entertainment
+अयूब ख़ान (अभिनेता),धर्म,इस्लाम,text,OTHER,entertainment
+अयूब ख़ान (अभिनेता),माता-पिता,नासीर ख़ानबेगम पारा,person,PERSON,entertainment
+अयूब ख़ान (अभिनेता),संबंधी,दिलीप कुमार (चाचा)सैरा बनु (चाची),person,PERSON,entertainment
+अरमान जैन,जन्म,"23 जून 1990 (आयु 35)मुंबई, भारत",date,OTHER,entertainment
+अरमान जैन,राष्ट्रीयता,भारतीय,text,OTHER,entertainment
+अरमान जैन,माता-पिता,"मनोज जैन, रीमा जैन",person,PERSON,entertainment
+अरमान जैन,पेशा,अभिनेता,text,OTHER,entertainment
+अरमान जैन,कार्यकाल,2014-वर्तमान,text,OTHER,entertainment
+अरमान जैन,संबंधी,"करिस्मा कपूर, करीना कपूर, रणबीर कपूर, आदार जैन",person,PERSON,entertainment
+अरुणोदय सिंह,जन्म,"17 फ़रवरी 1983 (आयु 43)मेंडोरा, भोपाल, मध्यप्रदेश",date,OTHER,entertainment
+अरुणोदय सिंह,पेशा,अभिनेता,text,OTHER,entertainment
+अरुणोदय सिंह,कार्यकाल,2009-वर्तमान,text,OTHER,entertainment
+अरुणोदय सिंह,ऊंचाई,6 फीट 4 इंच (1.93 मी॰),text,OTHER,entertainment
+अर्जुन कपूर,जन्म,"26 जून 1975 (1975 -06-26) (आयु 50)मुम्बई, महाराष्ट्र, भारत",date,OTHER,entertainment
+अर्जुन कपूर,राष्ट्रीयता,भारतीय,text,OTHER,entertainment
+अर्जुन कपूर,पेशा,"अभिनेता, सहायक निदेशक, एसोसिएट निर्माता",text,OTHER,entertainment
+अर्जुन कपूर,कार्यकाल,2003-वर्तमान,text,OTHER,entertainment
+अर्जुन बिज्लानी,जन्म,"31 अक्टूबर 1982 (आयु 43)मुंबई, महाराष्ट्र, भारत",date,OTHER,entertainment
+अर्जुन बिज्लानी,पेशा,अभिनेता,text,OTHER,entertainment
+अर्जुन बिज्लानी,जीवनसाथी,नेहा स्वामी (2013),person,PERSON,entertainment
+अर्जुन बिज्लानी,कार्यकाल,2004 - वर्तमान,text,OTHER,entertainment
+अली असगर,जन्म,25 जुलाई 1966,date,OTHER,entertainment
+अली असगर,पेशा,"अभिनेता, हास्यकार",text,OTHER,entertainment
+अली असगर,कार्यकाल,2000 - वर्तमान,text,OTHER,entertainment
+अश्विन मुशरन,जन्म,"19 मई 1972मुंबई, भारत",date,OTHER,entertainment
+अश्विन मुशरन,पेशा,अभिनेता,text,OTHER,entertainment
+अश्विन मुशरन,कार्यकाल,2005-वर्तमान,text,OTHER,entertainment
+आदर जैन,जन्म,"5 अगस्त 1994 (आयु 31)मुंबई, भारत",date,OTHER,entertainment
+आदर जैन,राष्ट्रीयता,भारतीय,text,OTHER,entertainment
+आदर जैन,माता-पिता,"मनोज जैन, रीमा जैन",person,PERSON,entertainment
+आदर जैन,पेशा,अभिनेता,text,OTHER,entertainment
+आदर जैन,कार्यकाल,2017-वर्तमान,text,OTHER,entertainment
+आदर जैन,संबंधी,करिश्मा कपूर,person,PERSON,entertainment
+आम्रपाली दुबे,जन्म,"11 जनवरी 1987 (आयु 39)गोरखपुर, उत्तर प्रदेश , भारत",date,OTHER,entertainment
+आम्रपाली दुबे,आवास,"मुंबई, महाराष्ट्र, भारत",place,LOCATION,entertainment
+आम्रपाली दुबे,पेशा,"अभिनेत्री, टी वी प्रस्तुतकर्ता, महिला मॉडल",text,OTHER,entertainment
+आम्रपाली दुबे,कार्यकाल,2008-वर्तमान,text,OTHER,entertainment
+चैतन्य बिश्नोई,जन्म,"25 अगस्त 1994 (आयु 31)दिल्ली, भारतीय",date,OTHER,sports
+चैतन्य बिश्नोई,बल्लेबाजी की शैली,बाएं हाथ से बल्लेबाजी,text,OTHER,sports
+चैतन्य बिश्नोई,2018,चेन्नई सुपर किंग्स,organization,ORGANIZATION,sports
+चैतन्य बिश्नोई,भूमिका,बल्लेबाज,text,OTHER,sports
+पवन देशपांडे,पूरा नाम,पवन उदय देशपांडे,person,PERSON,sports
+पवन देशपांडे,जन्म,"16 सितम्बर 1989 (आयु 36)धारवाड़, कर्नाटक, भारत",date,OTHER,sports
+पवन देशपांडे,बल्लेबाजी की शैली,बाएं हाथ से बल्लेबाजी,text,OTHER,sports
+पवन देशपांडे,2018-वर्तमान,रॉयल चैलेंजर्स बैंगलोर,organization,ORGANIZATION,sports
+पवन देशपांडे,भूमिका,हरफनमौला खिलाड़ी,person,PERSON,sports
+श्रेयस गोपाल,पूरा नाम,रंगास्वामी श्रेयस गोपाल,person,PERSON,sports
+श्रेयस गोपाल,जन्म,"4 सितम्बर 1993 (आयु 32)बैंगलोर, कर्नाटक, भारत",date,OTHER,sports
+श्रेयस गोपाल,बल्लेबाजी की शैली,दाहिने हाथ से,text,OTHER,sports
+श्रेयस गोपाल,2013/14-वर्तमान,कर्नाटक,place,LOCATION,sports
+श्रेयस गोपाल,2014-वर्तमान,मुम्बई इंडियन्स,organization,ORGANIZATION,sports
+श्रेयस गोपाल,भूमिका,हरफनमौला,person,PERSON,sports
+सिद्धार्थ कौल,पूरा नाम,सिद्धार्थ कॉल,text,OTHER,sports
+सिद्धार्थ कौल,जन्म,"19 मई 1990 (आयु 35)पठानकोट, पंजाब, भारत",date,OTHER,sports
+सिद्धार्थ कौल,राष्ट्रीय पक्ष,भारत,place,LOCATION,sports
+सिद्धार्थ कौल,2008,कोलकाता नाइट राइडर्स,organization,ORGANIZATION,sports
+सिद्धार्थ कौल,उपनाम,सिड,text,OTHER,sports
+सिद्धार्थ कौल,बल्लेबाजी की शैली,दाहिने हाथ से,text,OTHER,sports
+सिद्धार्थ कौल,भूमिका,गेंदबाज,text,OTHER,sports
+सिद्धार्थ कौल,परिवार,तेज कॉल (पिता)उदय कॉल (भाई),text,OTHER,sports
+सिद्धेश लाड,पूरा नाम,सिद्धेश दिनेश लाड,person,PERSON,sports
+सिद्धेश लाड,जन्म,"23 मई 1992 (आयु 33)मुम्बई, महाराष्ट्र, भारत",date,OTHER,sports
+सिद्धेश लाड,बल्लेबाजी की शैली,दाहिने हाथ से,text,OTHER,sports
+सिद्धेश लाड,2013-वर्तमान,मुम्बई,place,LOCATION,sports
+सिद्धेश लाड,2015-वर्तमान,मुम्बई इंडियन्स,organization,ORGANIZATION,sports
+सिद्धेश लाड,भूमिका,बल्लेबाज,text,OTHER,sports
+थंगरसू नटराजन,जन्म,"27 मई 1991 (आयु 34)सालेम, तमिलनाडू, भारत",date,OTHER,sports
+थंगरसू नटराजन,बल्लेबाजी की शैली,बाएं हाथ से बल्लेबाजी,text,OTHER,sports
+थंगरसू नटराजन,2015-वर्तमान,तमिलनाडू,place,LOCATION,sports
+थंगरसू नटराजन,2018-वर्तमान,सनराइजर्स हैदराबाद,organization,ORGANIZATION,sports
+थंगरसू नटराजन,भूमिका,गेंदबाज,text,OTHER,sports
+थंगरसू नटराजन,2017,किंग्स इलेवन पंजाब,place,LOCATION,sports
+मोहित राठी,जन्म,"13 जनवरी 1999 (आयु 27)रोहतक, हरियाणा,भारत",date,OTHER,sports
+मोहित राठी,बल्लेबाजी की शैली,दाहिने हाथ के बलेबाज,text,OTHER,sports
+मोहित राठी,2023,पंजाब किंग्स,organization,ORGANIZATION,sports
+मोहित राठी,भूमिका,ऑलराउंडर,text,OTHER,sports
+मोहित राठी,2022-वर्तमान,सर्विसेज,text,OTHER,sports
+मोहित राठी,2025-वर्तमान,रॉयल चैलेंजर्स बेंगलुरु,organization,ORGANIZATION,sports
+नवजोत सिंह सिद्धू,पूर्वा धिकारी,रघुनंदन लाल भाटिया,person,PERSON,sports
+नवजोत सिंह सिद्धू,चुनाव-क्षेत्र,अमृतसर,place,LOCATION,sports
+नवजोत सिंह सिद्धू,राजनीतिक दल,भारतीय राष्ट्रीय कांग्रेस,organization,ORGANIZATION,sports
+नवजोत सिंह सिद्धू,धर्म,सिख,text,OTHER,sports
+नवजोत सिंह सिद्धू,उत्तरा धिकारी,अमरिंदर सिंह,person,PERSON,sports
+नवजोत सिंह सिद्धू,जन्म,"पटियाला, पंजाब",place,LOCATION,sports
+नवजोत सिंह सिद्धू,निवास,पटियाला,place,LOCATION,sports
+अंकित राजपूत,पूरा नाम,अंकित सिंह राजपूत,person,PERSON,sports
+अंकित राजपूत,जन्म,"4 दिसम्बर 1993 (आयु 32)कानपुर, उत्तर प्रदेश, भारत",date,OTHER,sports
+अंकित राजपूत,बल्लेबाजी की शैली,दाहिने हाथ से,text,OTHER,sports
+अंकित राजपूत,2012/13-वर्तमान,उत्तर प्रदेश,place,LOCATION,sports
+अंकित राजपूत,2013,चेन्नई सुपर किंग्स,organization,ORGANIZATION,sports
+अंकित राजपूत,भूमिका,गेंदबाज,text,OTHER,sports
+अंकित राजपूत,2016-2017,कोलकाता नाइट राइडर्स (शर्ट नंबर 03),organization,ORGANIZATION,sports
+अंकित राजपूत,2018-19-2020,किंग्स इलेवन पंजाब राजस्थान रॉयल्स (शर्ट नंबर 3),organization,ORGANIZATION,sports
+अंगक्रिश रघुवंशी,जन्म,"5 जून 2004 (आयु 21)दिल्ली, भारत",date,OTHER,sports
+अंगक्रिश रघुवंशी,बल्लेबाजी की शैली,दाहिने हाथ से,text,OTHER,sports
+अंगक्रिश रघुवंशी,2023/24-present,मुंबई,place,LOCATION,sports
+अंगक्रिश रघुवंशी,2024-present,कोलकाता नाइट राइडर्स,organization,ORGANIZATION,sports
+अंगक्रिश रघुवंशी,भूमिका,विकेटकीपर बल्लेबाज,text,OTHER,sports
+अंबाती रायडू,पूरा नाम,अंबटि तिरुपति रायुडु,place,LOCATION,sports
+अंबाती रायडू,बल्लेबाजी की शैली,दायें हाथ के,text,OTHER,sports
+अंबाती रायडू,2010,मुंबई इंडियंस,organization,ORGANIZATION,sports
+अंबाती रायडू,जन्म,"गुंटूर, आन्ध्र प्रदेश, भारत",place,LOCATION,sports
+अंबाती रायडू,भूमिका,बल्लेबाज़ी,text,OTHER,sports
+अंबाती रायडू,2001/02-2009/10,हैदराबाद,place,LOCATION,sports
+अंबाती रायडू,2005/06,आन्ध्रा,place,LOCATION,sports
+अंबाती रायडू,2010/11-वर्तमान,बड़ोदरा,place,LOCATION,sports
+अंशुल त्रिपाठी,जन्म,"2 जून 1990 (आयु 35)ग्वालियर, मध्य प्रदेश, भारत",date,OTHER,sports
+अंशुल त्रिपाठी,बल्लेबाजी की शैली,दाहिने हाथ से बल्लेबाज़ी,text,OTHER,sports
+अंशुल त्रिपाठी,2018-वर्तमान,मध्य प्रदेश,place,LOCATION,sports
+अंशुल त्रिपाठी,भूमिका,बल्लेबाज़,text,OTHER,sports
+अक्षर पटेल,पूरा नाम,अक्षर राजेशभाई पटेल,person,PERSON,sports
+अक्षर पटेल,जन्म,"20 जनवरी 1994 (आयु 32)आनंद, गुजरात, भारत",date,OTHER,sports
+अक्षर पटेल,उपनाम,"अक्षर, बापू",text,OTHER,sports
+अक्षर पटेल,राष्ट्रीय पक्ष,भारत (2014-वर्तमान),place,LOCATION,sports
+अक्षर पटेल,2019-वर्तमान,दिल्ली कैपिटल्स (शर्ट नंबर 20),organization,ORGANIZATION,sports
+अक्षर पटेल,बल्लेबाजी की शैली,बाएँ हाथ से,text,OTHER,sports
+अक्षर पटेल,भूमिका,हरफनमौला,person,PERSON,sports
+अक्षर पटेल,टेस्ट में पदार्पण (कैप 302),13 फरवरी 2021 बनाम इंग्लैंड,date,OTHER,sports
+अजय जडेजा,पूरा नाम,अजयसिंहजी दौलतसिंहजी जड़ेजा,person,PERSON,sports
+अजय जडेजा,जन्म,"1 फ़रवरी 1971 (आयु 55)जामनगर, गुजरात, भारत",date,OTHER,sports
+अजय जडेजा,कद,5 फीट 10 इंच (1.78 मी॰),text,OTHER,sports
+अजय जडेजा,राष्ट्रीय पक्ष,भारत,place,LOCATION,sports
+अजय जडेजा,बल्लेबाजी की शैली,दायें हाथ के,text,OTHER,sports
+अजय जडेजा,भूमिका,"बलेबाज,",text,OTHER,sports
+अजय जडेजा,टेस्ट में पदार्पण (कैप 196),13 नवम्बर 1992 बनाम दक्षिण अफ़्रीका,date,OTHER,sports
+अजय जडेजा,अंतिम टेस्ट,26 फरवरी 2000 बनाम दक्षिण अफ्रीका,date,OTHER,sports
+अजय शर्मा,पूरा नाम,अजय कुमार शर्मा,person,PERSON,sports
+अजय शर्मा,जन्म,"3 अप्रैल 1964 (आयु 62)दिल्ली, भारत",date,OTHER,sports
+अजय शर्मा,भूमिका,बल्लेबाज,text,OTHER,sports
+अजय शर्मा,राष्ट्रीय पक्ष,भारत,place,LOCATION,sports
+अजय शर्मा,परिवार,मनन शर्मा (पुत्र),person,PERSON,sports
+अजय शर्मा,एकमात्र टेस्ट (कैप 182),11 जनवरी 1988 बनाम वेस्टइंडीज,date,OTHER,sports
+अजय शर्मा,वनडे पदार्पण (कैप 64),2 जनवरी 1988 बनाम वेस्टइंडीज,date,OTHER,sports
+अजय शर्मा,अंतिम एक दिवसीय,16 नवम्बर 1993 बनाम वेस्टइंडीज,date,OTHER,sports
+अजिंक्य रहाणे,पूरा नाम,अजिंक्य मधुकर रहाणे,person,PERSON,sports
+अजिंक्य रहाणे,जन्म,"6 जून 1988 (आयु 37)मुम्बई, महाराष्ट्र, भारत",date,OTHER,sports
+अजिंक्य रहाणे,बल्लेबाजी की शैली,दाहिने हाथ के बल्लेबाज़,text,OTHER,sports
+अजिंक्य रहाणे,राष्ट्रीय पक्ष,भारत,place,LOCATION,sports
+अजिंक्य रहाणे,भूमिका,बल्लेबाज,text,OTHER,sports
+अजिंक्य रहाणे,टेस्ट में पदार्पण,32 54 बनाम 54,text,OTHER,sports
+अजीत आगरकर,पूरा नाम,अजीत भालचन्द्र अगरकर,person,PERSON,sports
+अजीत आगरकर,जन्म,"4 दिसम्बर 1977 (आयु 48)मुम्बई, महाराष्ट्र, भारत",date,OTHER,sports
+अजीत आगरकर,बल्लेबाजी की शैली,दाहिने हाथ के बल्लेबाज़।,text,OTHER,sports
+अजीत आगरकर,राष्ट्रीय पक्ष,भारत,place,LOCATION,sports
+अजीत आगरकर,2008-2010,कोलकाता नाईट राइडर्स,organization,ORGANIZATION,sports
+अजीत आगरकर,भूमिका,हरफनमौला,person,PERSON,sports
+अजीत आगरकर,टेस्ट में पदार्पण,7 अक्टूबर 1998 बनाम ज़िम्बाब्वे,date,OTHER,sports
+अजीत आगरकर,अंतिम टेस्ट,13 जनवरी 2006 बनाम पाकिस्तान,date,OTHER,sports
+अतित शेठ,पूरा नाम,अतीत अर्पित शेठ,place,LOCATION,sports
+अतित शेठ,जन्म,"3 फ़रवरी 1996 (आयु 30)वडोदरा, गुजरात, भारत",date,OTHER,sports
+अतित शेठ,बल्लेबाजी की शैली,दांया हाथ,text,OTHER,sports
+अतित शेठ,भूमिका,हरफनमौला,person,PERSON,sports
+अतित शेठ,2015-वर्तमान,बड़ौदा,text,OTHER,sports
+अनिकेत चौधरी,पूरा नाम,अनिकेत विनोद चौधरी,person,PERSON,sports
+अनिकेत चौधरी,जन्म,"28 जनवरी 1990 (आयु 36)बीकानेर, राजस्थान, भारत",date,OTHER,sports
+अनिकेत चौधरी,उपनाम,अनिकेत,text,OTHER,sports
+अनिकेत चौधरी,2011-वर्तमान,राजस्थान,place,LOCATION,sports
+अनिकेत चौधरी,2017-present,रॉयल चैलेंजर्स बैंगलोर,organization,ORGANIZATION,sports
+अनिकेत चौधरी,बल्लेबाजी की शैली,दाहिने हाथ से बल्लेबाजी,text,OTHER,sports
+अनिकेत चौधरी,भूमिका,गेंदबाज,text,OTHER,sports
+अनिकेत चौधरी,2013,किंग्स इलेवन पंजाब,place,LOCATION,sports
+अनिरुद्ध जोशी,जन्म,"7 नवम्बर 1987 (आयु 38)बैंगलोर, कर्नाटक, भारत",date,OTHER,sports
+अनिरुद्ध जोशी,बल्लेबाजी की शैली,दाहिने हाथ से बल्लेबाजी,text,OTHER,sports
+अनिरुद्ध जोशी,2018,रॉयल चैलेंजर्स बैंगलोर,organization,ORGANIZATION,sports
+अनिरुद्ध जोशी,भूमिका,गेंदबाज,text,OTHER,sports
+अनिल कुंबले,पूरा नाम,अनिल कुंबले,person,PERSON,sports
+अनिल कुंबले,जन्म,"17 अक्टूबर 1970 (आयु 55)बेंगलुरु, भारत",date,OTHER,sports
+अनिल कुंबले,उपनाम,जम्बो,place,LOCATION,sports
+अनिल कुंबले,कद,6 फीट 2 इंच (1.88 मी॰),text,OTHER,sports
+अनिल कुंबले,२००६,सरे काउन्टी क्रिकेट क्लब,organization,ORGANIZATION,sports
+अनिल कुंबले,बल्लेबाजी की शैली,दाएं हाथ,text,OTHER,sports
+अनिल कुंबले,भूमिका,"पूर्व कोच ,पूर्व गेन्दबाज़ तथा पूर्व टेस्ट कप्तान",text,OTHER,sports
+अनिल कुंबले,राष्ट्रीय पक्ष,भारत,place,LOCATION,sports
+अनुज रावत,पूरा नाम,अनुज रावत,person,PERSON,sports
+अनुज रावत,जन्म,"17 अक्टूबर 1999 (आयु 26)रामनगर, उत्तराखंड",date,OTHER,sports
+अनुज रावत,बल्लेबाजी की शैली,बाएँ हाथ से,text,OTHER,sports
+अनुज रावत,,दिल्ली,place,LOCATION,sports
+अनुज रावत,भूमिका,विकेट-कीपर,text,OTHER,sports
+अनुराग सारंगी,जन्म,"17 दिसम्बर 1992 (आयु 33)भुवनेश्वर, ओडिशा, भारत",date,OTHER,sports
+अनुराग सारंगी,उपनाम,गुड्डू,person,PERSON,sports
+अनुराग सारंगी,बल्लेबाजी की शैली,बायां हाथ,text,OTHER,sports
+अनुराग सारंगी,2014-वर्तमान,ओडिशा,place,LOCATION,sports
+अभिनव मनोहर,पूरा नाम,अभिनव मनोहर,person,PERSON,sports
+अभिनव मनोहर,जन्म,"16 सितम्बर 1994 (आयु 31)बैंगलोर, कर्नाटक, भारत",date,OTHER,sports
+अभिनव मनोहर,बल्लेबाजी की शैली,दांये हाथ से,text,OTHER,sports
+अभिनव मनोहर,2021/22-वर्तमान,कर्नाटक,place,LOCATION,sports
+अभिनव मनोहर,2022,गुजरात टाइटन्स,organization,ORGANIZATION,sports
+अभिमन्यु मिथुन,पूरा नाम,अभिमन्यु मिथुन,person,PERSON,sports
+अभिमन्यु मिथुन,जन्म,"25 अक्टूबर 1989 (आयु 36)बैंगलोर, कर्नाटक, भारत",date,OTHER,sports
+अभिमन्यु मिथुन,कद,6 फीट 2 इंच (1.88 मी॰),text,OTHER,sports
+अभिमन्यु मिथुन,राष्ट्रीय पक्ष,भारत,place,LOCATION,sports
+अभिमन्यु मिथुन,2009,रॉयल चैलेंजर्स बैंगलोर,organization,ORGANIZATION,sports
+अभिमन्यु मिथुन,बल्लेबाजी की शैली,दाहिना हाथ,text,OTHER,sports
+अभिमन्यु मिथुन,भूमिका,बॉलिंग ऑलराउंडर,text,OTHER,sports
+अभिमन्यु मिथुन,टेस्ट में पदार्पण,18 जुलाई 2010 बनाम श्रीलंका,date,OTHER,sports
+अमय खुरासिया,जन्म,"18 मई 1972 (आयु 53)Jabalpur, Madhya Pradesh, India",date,OTHER,sports
+अमय खुरासिया,भूमिका,बल्लेबाज़,text,OTHER,sports
+अमय खुरासिया,राष्ट्रीय पक्ष,भारत,place,LOCATION,sports
+अमय खुरासिया,वनडे पदार्पण,March 1999 बनाम Sri Lanka,place,LOCATION,sports
+अमय खुरासिया,अंतिम एक दिवसीय,15 November 2001 बनाम Sri Lanka,place,LOCATION,sports
+आरती मेहरा,नागरिकता,भारत,place,LOCATION,politics
+आरती मेहरा,पेशा,राजनीतिज्ञ,text,OTHER,politics
+आरती मेहरा,राजनैतिक पार्टी,भारतीय जनता पार्टी,organization,ORGANIZATION,politics
+आरती मेहरा,शिक्षा,"दिल्ली विश्वविद्यालय, मिरांडा हाउस",place,LOCATION,politics
+अताउररहमान,जन्म,"10 जनवरी 1968बरेली, उत्तर प्रदेश, भारत",date,OTHER,politics
+अताउररहमान,आलमा माटर,अलीगढ़ मुस्लिम विश्वविद्यालय,organization,ORGANIZATION,politics
+अताउररहमान,पेशा,राजनीतिज्ञ,text,OTHER,politics
+अताउररहमान,जीवनसाथी,फरीदा रहमान,person,PERSON,politics
+अताउररहमान,राजनीतिक दल,समाजवादी पार्टी,organization,ORGANIZATION,politics
+अताउररहमान,माता-पिता,शफीक अहमद,person,PERSON,politics
+अताउररहमान,रिश्तेदार,"वफ़ा उर रहमान(भाई), नसीम उर्रहमान (भाई)",person,PERSON,politics
+अमरनाथ विद्यालंकार,जन्म,"8 दिसम्बर 1901भेड़ा, शाहपुर जिला, ब्रितानी भारत",date,OTHER,politics
+अमरनाथ विद्यालंकार,राष्ट्रीयता,भारतीय,text,OTHER,politics
+अमरनाथ विद्यालंकार,राजनैतिक पार्टी,भारतीय राष्ट्रीय कांग्रेस,organization,ORGANIZATION,politics
+अमरनाथ विद्यालंकार,जीवन संगी,शान्ता देवी,person,PERSON,politics
+अमरनाथ विद्यालंकार,मृत्यु,"21 सितम्बर 1985 (उम्र 83 वर्ष) नई दिल्ली, भारत",date,OTHER,politics
+अमरनाथ विद्यालंकार,विद्या अर्जन,गुरुकुल कांगड़ी विश्वविद्यालय,organization,ORGANIZATION,politics
+अमरनाथ विद्यालंकार,धर्म,हिन्दू,text,OTHER,politics
+अमित जोगी,जन्म,7 अगस्त 1977 (आयु 48),date,OTHER,politics
+अमित जोगी,राष्ट्रीयता,भारतीय,text,OTHER,politics
+अमित जोगी,राजनीतिक दल,भारतीय राष्ट्रीय कांग्रेस वर्तमान में जनता कांग्रेस छत्तीसगढ़ जे,organization,ORGANIZATION,politics
+अमित जोगी,जीवन संगी,रिचा जोगी,person,PERSON,politics
+अम्बिकाचरण मजुमदार,जन्म,"1850Sandiya, फरीदपुर जिला, बंगाल",place,LOCATION,politics
+अम्बिकाचरण मजुमदार,मृत्यु,1922 (72 वर्ष की आयु में),date,OTHER,politics
+अम्बिकाचरण मजुमदार,राजनीतिक दल,भारतीय राष्ट्रीय कांग्रेस (1916),organization,ORGANIZATION,politics
+अरुण गवली,जन्म,"अरुण गुलाब अहीर17 जुलाई 1955 (आयु 70)कोपरगाव, अहमदनगर जिला, महाराष्ट्र",date,OTHER,politics
+अरुण गवली,राष्ट्रीयता,भारत,place,LOCATION,politics
+अरुण गवली,पेशा,राजनेता व समाजसेवा,text,OTHER,politics
+अरुण गवली,पदवी,डैडी,person,PERSON,politics
+अरुण गवली,राजनैतिक पार्टी,आखिल भारतीय सेना,organization,ORGANIZATION,politics
+अरुण गवली,कार्यकाल,1970 - मौजूद,text,OTHER,politics
+अरुण गवली,धर्म,हिंदू,text,OTHER,politics
+अरुण गवली,जीवनसाथी,अाशा गवली,person,PERSON,politics
+अर्जुन राम मेघवाल,प्रधानमंत्री,नरेंद्र मोदी,person,PERSON,politics
+अर्जुन राम मेघवाल,चुनाव-क्षेत्र,बीकानेर,place,LOCATION,politics
+अर्जुन राम मेघवाल,जन्म,20 दिसम्बर 1954 (आयु 71),date,OTHER,politics
+अर्जुन राम मेघवाल,राजनीतिक दल,भारतीय जनता पार्टी,organization,ORGANIZATION,politics
+अर्जुन राम मेघवाल,व्यवसाय,प्रशासनिक अधिकारी,text,OTHER,politics
+अर्जुन राम मेघवाल,पूर्वा धिकारी,धर्मेंद्र,person,PERSON,politics
+अर्जुन राम मेघवाल,निवास,बीकानेर,place,LOCATION,politics
+अर्जुन राम मेघवाल,धर्म,हिन्दू,text,OTHER,politics
+आकाश विजयवर्गीय,पूर्वा धिकारी,उषा ठाकुर,person,PERSON,politics
+आकाश विजयवर्गीय,चुनाव-क्षेत्र,इंदौर-3,place,LOCATION,politics
+आकाश विजयवर्गीय,बहुमत,"67,075 (50.96%)",text,OTHER,politics
+आकाश विजयवर्गीय,जन्म,"12 सितम्बर 1984 (आयु 41)इंदौर, मध्यप्रदेश",date,OTHER,politics
+आकाश विजयवर्गीय,राजनीतिक दल,भारतीय जनता पार्टी,organization,ORGANIZATION,politics
+आकाश विजयवर्गीय,राष्ट्रीयता,भारतीय,text,OTHER,politics
+आकाश विजयवर्गीय,निवास,"880/9, नन्दानगर, इंदौर, मध्यप्रदेश",place,LOCATION,politics
+आकाश विजयवर्गीय,व्यवसाय,राजनीतिज्ञ,text,OTHER,politics
+आज़म खान,पूर्वा धिकारी,मंजूर अली खान,person,PERSON,politics
+आज़म खान,चुनाव-क्षेत्र,रामपुर (विधानसभा निर्वाचन क्षेत्र),place,LOCATION,politics
+आज़म खान,जन्म,"14 अगस्त 1948 (आयु 77)रामपुर,",date,OTHER,politics
+आज़म खान,राष्ट्रीयता,भारतीय,text,OTHER,politics
+आज़म खान,राजनीतिक दल,समाजवादी पार्टी,organization,ORGANIZATION,politics
+आज़म खान,उत्तरा धिकारी,अफरोज अली खान,person,PERSON,politics
+आज़म खान,अन्य राजनीतिकसंबद्धताऐं,जनता पार्टीजनता दललोक दल &जनता पार्टी (सेकुलर),organization,ORGANIZATION,politics
+आज़म खान,जीवन संगी,तज़ीन फ़ातिमा (पत्नी),person,PERSON,politics
+आनन्द दिघे,जन्म,"27 जनवरी 1951थाणे, मुम्बई",date,OTHER,politics
+आनन्द दिघे,अन्य नाम,धर्मवीर,text,OTHER,politics
+आनन्द दिघे,पेशा,राजनेता (शिवसेना के नेता),organization,ORGANIZATION,politics
+आनन्द दिघे,मृत्यु,"26 अगस्त 2001 (उम्र 50 वर्ष)थाणे, महाराष्ट्र",date,OTHER,politics
+आनन्द दिघे,राजनीतिक दल,शिव सेना,organization,ORGANIZATION,politics
+आनंदराज आंबेडकर,जन्म,"2 जून 1960 (आयु 65)मुम्बई, महाराष्ट्र",date,OTHER,politics
+आनंदराज आंबेडकर,राष्ट्रीयता,भारतीय,text,OTHER,politics
+आनंदराज आंबेडकर,राजनीतिक दल,रिपब्लिकन सेना,organization,ORGANIZATION,politics
+आनंदराज आंबेडकर,धर्म,बौद्ध धर्म,text,OTHER,politics
+प्रकाश आम्बेडकर,चुनाव-क्षेत्र,महाराष्ट्र,place,LOCATION,politics
+प्रकाश आम्बेडकर,जन्म,"10 मई 1954 (आयु 71)बॉम्बे, महाराष्ट्र",date,OTHER,politics
+प्रकाश आम्बेडकर,राष्ट्रीयता,भारतीय,text,OTHER,politics
+प्रकाश आम्बेडकर,राजनीतिक दल,भारिप बहुजन महासंघ वंचित बहुजन आघाड़ी,organization,ORGANIZATION,politics
+प्रकाश आम्बेडकर,जीवन संगी,अंजलि मायदेव,person,PERSON,politics
+प्रकाश आम्बेडकर,धर्म,बौद्ध धर्म,text,OTHER,politics
+आर शंकर,राज्यपाल,वी वी गिरि,person,PERSON,politics
+आर शंकर,जन्म,"30 अप्रैल 1909Puthoor, kollam, Travancore, British India",date,OTHER,politics
+आर शंकर,राजनीतिक दल,भारतीय राष्ट्रीय कांग्रेस,organization,ORGANIZATION,politics
+आर शंकर,जीवन संगी,लक्ष्मीकुट्टयम्मा,place,LOCATION,politics
+आर शंकर,उत्तरा धिकारी,C. H. Mohammed Koya (1981),person,PERSON,politics
+आर शंकर,मृत्यु,7 नवम्बर 1972 (उम्र 63 वर्ष),date,OTHER,politics
+आशा नौटियाल,चुनाव-क्षेत्र,केदारनाथ,place,LOCATION,politics
+आशा नौटियाल,जन्म,"२५ जून, १९६९",date,OTHER,politics
+आशा नौटियाल,राजनीतिक दल,भारतीय जनता पार्टी,organization,ORGANIZATION,politics
+आशा नौटियाल,जीवन संगी,रमेश नौटियाल,person,PERSON,politics
+आशा नौटियाल,धर्म,हिन्दू,text,OTHER,politics
+आशा नौटियाल,निवास,उखीमठ,place,LOCATION,politics
+ईश्वरी बाई,पूर्वा धिकारी,टी. एन. सदालक्ष्मी,person,PERSON,politics
+ईश्वरी बाई,जन्म,01 दिसम्बर 1918चिलकलगुड़ा,date,OTHER,politics
+ईश्वरी बाई,राष्ट्रीयता,भारतीय,text,OTHER,politics
+ईश्वरी बाई,राजनीतिक दल,भारतीय रिपब्लिकन पार्टी,organization,ORGANIZATION,politics
+ईश्वरी बाई,उत्तरा धिकारी,ताडूर बाला गौड़,person,PERSON,politics
+ईश्वरी बाई,मृत्यु,25 फ़रवरी 1991 (उम्र 72 वर्ष)हैदराबाद,date,OTHER,politics
+ईश्वरी बाई,बच्चे,जे. गीता रेड्डी (पुत्री),person,PERSON,politics
+ईश्वरी बाई,व्यवसाय,राजनीतिज्ञ,text,OTHER,politics
+उपिंदरजीत कौर,पूर्वा धिकारी,गुरमल सिंह (राजनीतिज्ञ),person,PERSON,politics
+उपिंदरजीत कौर,चुनाव-क्षेत्र,सुल्तानपुर,place,LOCATION,politics
+उपिंदरजीत कौर,राजनीतिक दल,शिरोमणि अकाली दल,organization,ORGANIZATION,politics
+उपिंदरजीत कौर,धर्म,सिख धर्म,text,OTHER,politics
+उपिंदरजीत कौर,उत्तरा धिकारी,राजिंदर कौर भट्टल,person,PERSON,politics
+उपिंदरजीत कौर,निवास,"कपूरथला, पंजाब, भारत",place,LOCATION,politics
+उपेंद्र (अभिनेता),जन्म,"उपेंद्र राव18 सितम्बर 1968 (आयु 57)कुंडपुरा, मैसूर, भारत",date,OTHER,politics
+उपेंद्र (अभिनेता),अन्य नाम,"उप्पी, रियल स्टार",person,PERSON,politics
+उपेंद्र (अभिनेता),पेशा,"अभिनेता, निर्देशक, फिल्म निर्माता, गीतकार, पटकथा लेखक, गायक, राजनीतिज्ञ",text,OTHER,politics
+उपेंद्र (अभिनेता),राजनीतिक दल,उत्तम प्रजाकीया पार्टी,organization,ORGANIZATION,politics
+उपेंद्र (अभिनेता),जीवनसाथी,प्रियंका उपेंद्र (वि॰ 2003),person,PERSON,politics
+उमेश चन्द्र बनर्जी,जन्म,"29 दिसम्बर 1844कलकत्ता, ब्रितानी भारत",date,OTHER,politics
+उमेश चन्द्र बनर्जी,राष्ट्रीयता,भारतीय,text,OTHER,politics
+उमेश चन्द्र बनर्जी,प्रसिद्धि का कारण,भारतीय राष्ट्रीय कांग्रेस के प्रथम अध्यक्ष व्योमश्र्चंद्रा बनर्जी,person,PERSON,politics
+उमेश चन्द्र बनर्जी,मौत,21 जुलाई 1906 (उम्र 61 वर्ष),date,OTHER,politics
+उमेश चन्द्र बनर्जी,शिक्षा की जगह,ओरिएंटल सेमिनरीहिन्दू स्कूल,text,OTHER,politics
+उमेश चन्द्र बनर्जी,पेशा,वकील,text,OTHER,politics
+उमेश चन्द्र बनर्जी,जीवनसाथी,हेमांगीनी मोतीलाल (वि॰ 1859),person,PERSON,politics
+ए. नफ़ीसत बीबी,चुनाव-क्षेत्र,अलाप्पुझा विधानसभा क्षेत्र,place,LOCATION,politics
+ए. नफ़ीसत बीबी,जन्म,22 मार्च 1924,date,OTHER,politics
+ए. नफ़ीसत बीबी,राजनीतिक दल,भारतीय राष्ट्रीय कांग्रेस,organization,ORGANIZATION,politics
+ए. नफ़ीसत बीबी,मृत्यु,11 मई 2015,date,OTHER,politics
+एन. गोपालस्‍वामी अयंगर,राजा,हरि सिंह,person,PERSON,politics
+एन. गोपालस्‍वामी अयंगर,जन्म,"31 मार्च 1882तंजावुर जिला, मद्रास प्रेसिडेन्सी",date,OTHER,politics
+एन. गोपालस्‍वामी अयंगर,राष्ट्रपति,राजेन्द्र प्रसाद,person,PERSON,politics
+एन. गोपालस्‍वामी अयंगर,प्रधानमंत्री,जवाहरलाल नेहरू,person,PERSON,politics
+एन. गोपालस्‍वामी अयंगर,उत्तरा धिकारी,कैलाश नाथ हस्कर,person,PERSON,politics
+एन. गोपालस्‍वामी अयंगर,मृत्यु,10 फ़रवरी 1953 (उम्र 70 वर्ष)मद्रास (अब चेन्नै),date,OTHER,politics
+एन. गोपालस्‍वामी अयंगर,जन्म का नाम,नरसिंह अयंगर गोपालस्वामी अयंगर,person,PERSON,politics
+एन॰ रंगास्वामी,उपराज्यपाल,किरण बेदी,person,PERSON,politics
+एन॰ रंगास्वामी,चुनाव-क्षेत्र,थत्तनचवाडी,place,LOCATION,politics
+एन॰ रंगास्वामी,जन्म,"4 अगस्त 1950 (आयु 75)पुदुचेरी, फ्रांसीसी भारत (now पुदुचेरी, भारत)",date,OTHER,politics
+एन॰ रंगास्वामी,राजनीतिक दल,ऑल इंडिया एन॰आर॰ कांग्रेस (2011 - वर्तमान),organization,ORGANIZATION,politics
+एन॰ रंगास्वामी,पूर्वा धिकारी,वी॰ वैथीलिंगम,person,PERSON,politics
+एन॰ रंगास्वामी,उत्तरा धिकारी,वी॰ वैथीलिंगम,person,PERSON,politics
+एन॰ रंगास्वामी,अन्य राजनीतिकसंबद्धताऐं,भारतीय राष्ट्रीय कांग्रेस (1990 - 2011),organization,ORGANIZATION,politics
+एन॰ रंगास्वामी,निवास,"न॰ 9, विनयागार कोइल स्ट्रीट, थिलस्पेट, पुद्दुचेरी - 605 009.",place,LOCATION,politics
+एम.ओ.एच. फारूक,मुख्यमंत्री,शिबू सोरेनअर्जुन मुंडा,person,PERSON,politics
+एम.ओ.एच. फारूक,जन्म,"6 सितंबर 1937पुदुचेरी, फ्रांसीसी भारत",date,OTHER,politics
+एम.ओ.एच. फारूक,शैक्षिक सम्बद्धता,"लोयला कॉलेज, चेन्नई",organization,ORGANIZATION,politics
+एम.ओ.एच. फारूक,पेशा,राजनीतिज्ञ,text,OTHER,politics
+एम.ओ.एच. फारूक,पूर्वा धिकारी,पी. शनमुगम,person,PERSON,politics
+एम.ओ.एच. फारूक,उत्तरा धिकारी,एस अरुमुगम,person,PERSON,politics
+एम.ओ.एच. फारूक,उपराज्यपाल,"एस.एल. सिलम,बी.डी. जट्टी",person,PERSON,politics
+एम.ओ.एच. फारूक,मृत्यु,"26 जनवरी 2012 (उम्र 74 वर्ष)चेन्नई, तमिलनाडु, भारत",date,OTHER,politics
+एल. मुरुगन,प्रधानमंत्री,नरेंद्र मोदी,person,PERSON,politics
+एल. मुरुगन,चुनाव-क्षेत्र,मध्य प्रदेश,place,LOCATION,politics
+एल. मुरुगन,उत्तरा धिकारी,निर्भर,text,OTHER,politics
+एल. मुरुगन,जन्म,"29 मई 1977 (आयु 48)कोनूर, नमाक्कल जिला, तमिलनाडु",date,OTHER,politics
+एल. मुरुगन,राजनीतिक दल,भारतीय जनता पार्टी,organization,ORGANIZATION,politics
+एल. मुरुगन,पूर्वा धिकारी,गायत्री रघुराम,person,PERSON,politics
+एल. मुरुगन,राष्ट्रपति,एम के स्टालिन,person,PERSON,politics
+एल. मुरुगन,जीवन संगी,C. कलैयारसी,person,PERSON,politics
+अनंत अग्रवाल,जन्म,"दिल्ली, भारत",place,LOCATION,science
+अनंत अग्रवाल,पेशा,"प्रोफ़ेसर, शोधकर्ता",text,OTHER,science
+अनंत अग्रवाल,प्रसिद्धि का कारण,MOOCएडएक्सMITx,text,OTHER,science
+मुस्तानसिर बार्मा,जन्म,"27 दिसम्बर 1950 (आयु 75)मुम्बई, भारत",date,OTHER,science
+मुस्तानसिर बार्मा,आवास,मुम्बई,place,LOCATION,science
+मुस्तानसिर बार्मा,राष्ट्रीयता,भारतीय,text,OTHER,science
+मुस्तानसिर बार्मा,संस्थान,"निदेशक, टाटा मूलभूत अनुसंधान संस्थान (2007 से)",organization,ORGANIZATION,science
+मुस्तानसिर बार्मा,नागरिकता,भारत,place,LOCATION,science
+मुस्तानसिर बार्मा,क्षेत्र,भौतिक विज्ञान,text,OTHER,science
+मुस्तानसिर बार्मा,शिक्षा,"कैंपियन स्कूल, मुम्बई, सेंट जेवियर्स कॉलेज, मुंबई, स्टोनी ब्रूक विश्वविद्यालय",organization,ORGANIZATION,science
+मुस्तानसिर बार्मा,प्रसिद्धि,सांख्यिकीय भौतिकी,text,OTHER,science
+शैलेश नायक,जन्म,"21 अगस्त 1953 (आयु 72)बिलीमोरा, नवसारी जिला, गुजरात",date,OTHER,science
+शैलेश नायक,राष्ट्रीयता,भारतीय,text,OTHER,science
+शैलेश नायक,संस्थान,"भारतीय अंतरिक्ष अनुसंधान संगठन, पृथ्वी विज्ञान मंत्रालय, INCOIS",organization,ORGANIZATION,science
+शैलेश नायक,उल्लेखनीय सम्मान,"पद्म श्री (विज्ञान और अभियांत्रिकी, 2024)",person,PERSON,science
+शैलेश नायक,शिक्षा,"महाराजा सयाजीराव विश्वविद्यालय, बड़ौदा",organization,ORGANIZATION,science
+शैलेश नायक,प्रसिद्धि,"सूनामी चेतावनी प्रणाली, मरीन जीआईएस, तटीय शोध",text,OTHER,science
+अतुल गुर्टु,जन्म,16 जनवरी 1946 (आयु 80)लाहौर,date,OTHER,science
+अतुल गुर्टु,राष्ट्रीयता,भारतीय,text,OTHER,science
+अतुल गुर्टु,संस्थान,"किंग अब्दुलाज़िज़ विश्वविद्यालय, जेद्दाह, सउदी अरब",place,LOCATION,science
+अतुल गुर्टु,क्षेत्र,प्रायोगिक कण भौतिकी,text,OTHER,science
+अतुल गुर्टु,प्रसिद्धि,प्रायोगिक उच्च ऊर्जा भौतिकी में उनके योगदान,text,OTHER,science
+अनिल काकोदकर,जन्म,"11 नवम्बर 1943 (आयु 82)बड़वानी जिला (जो पश्चिम निमाड़ मध्यप्रदेश में है)।, भारत",date,OTHER,science
+अनिल काकोदकर,आवास,"मुंबई, भारत",place,LOCATION,science
+अनिल काकोदकर,राष्ट्रीयता,भारतीय,text,OTHER,science
+अनिल काकोदकर,संस्थान,परमाणु ऊर्जा आयोग (भारत)परमाणु ऊर्जा विभाग (भारत)भाभा परमाणु अनुसंधान केन्द्र,organization,ORGANIZATION,science
+अनिल काकोदकर,उल्लेखनीय सम्मान,पद्म श्री (1998) पद्म भूषण (1999)पद्म विभूषण (2009) डॉ़ मोहन धारिया राष्ट्र निर्माण पुरस्कार (2019),person,PERSON,science
+अनिल काकोदकर,शिक्षा,रुपारेल कॉलेजवीजेटीआईमुंबई विश्वविद्यालयनॉटिंघम विश्वविद्यालय,organization,ORGANIZATION,science
+अनिल काकोदकर,प्रसिद्धि,मुस्कुराते बुद्धपोखरण-IIभारतीय परमाणु कार्यक्रम,text,OTHER,science
+अशेष प्रसाद मित्र,जन्म,"21 फ़रवरी 1927कोलकाता, पश्चिम बंगाल",date,OTHER,science
+अशेष प्रसाद मित्र,नागरिकता,भारतीय,text,OTHER,science
+अशेष प्रसाद मित्र,उल्लेखनीय सम्मान,"पद्म भूषण, १९८७",organization,ORGANIZATION,science
+अशेष प्रसाद मित्र,मृत्यु,3 सितम्बर 2007 (उम्र 80 वर्ष)नई दिल्ली,date,OTHER,science
+अशेष प्रसाद मित्र,राष्ट्रीयता,भारतीय,text,OTHER,science
+अशेष प्रसाद मित्र,प्रसिद्धि,रेडियो एवं अंतरिक्ष भौतिकी,text,OTHER,science
+असीमा चटर्जी,जन्म,"23 सितम्बर 1917कोलकाता, बंगाल, ब्रिटिश भारत",date,OTHER,science
+असीमा चटर्जी,राष्ट्रीयता,भारतीय,text,OTHER,science
+असीमा चटर्जी,संस्थान,कोलकाता विश्वविद्यालय,organization,ORGANIZATION,science
+असीमा चटर्जी,मृत्यु,"22 नवम्बर 2006 (उम्र 89 वर्ष)कोलकाता, पश्चिम बंगाल, भारत",date,OTHER,science
+असीमा चटर्जी,क्षेत्र,"कार्बनिक रासायनिकी, फायटोचिकित्सा",text,OTHER,science
+असीमा चटर्जी,शिक्षा,कोलकाता विश्वविद्यालय,organization,ORGANIZATION,science
+आत्माराम,जन्म,"12 अक्टूबर 1908शेबडाताली, ढाका, (आंग्लकालीक भारत) (सद्यः बांगलादेश)",date,OTHER,science
+आत्माराम,आवास,भारत,place,LOCATION,science
+आत्माराम,राष्ट्रीयता,भारतीय,text,OTHER,science
+आत्माराम,संस्थान,वैज्ञानिक एवं औद्योगिक अनुसंधान परिषद,organization,ORGANIZATION,science
+आत्माराम,मृत्यु,"6 फ़रवरी 1983 (उम्र 74 वर्ष)देहली, भारत",date,OTHER,science
+आत्माराम,जातियता,उत्तप्रदेशीय,text,OTHER,science
+आत्माराम,क्षेत्र,रसायनशास्त्र,text,OTHER,science
+आत्माराम,प्रसिद्धि,काच-संशोधन,text,OTHER,science
+आर्यभट,जन्म,"४७६कुसुमपुर (पाटलिपुत्र)पटना,भारत",place,LOCATION,science
+आर्यभट,मृत्यु,५५०(उम्र ७३-७४),text,OTHER,science
+आर्यभट,इनसे प्रभावित,"वराहमिहिर,भास्कराचार्य",person,PERSON,science
+आर्यभट,इनपर प्रभाव,सूर्य सिद्धांत,text,OTHER,science
+आर्यभट,युग,गुप्त काल,text,OTHER,science
+आर्यभट,मुख्य रुचियाँ,"गणित,खगोल शास्त्र,",text,OTHER,science
+आर्यभट,उल्लेखनीय कार्य,"आर्यभटीय,आर्यभट्ट सिद्धांत",text,OTHER,science
+आर्यभट,उल्लेखनीय विचार,"""π"" का अन्वेषण, सूर्य और चंद्रग्रहण का विस्तार ,चन्द्रमा पर प्रकाश का प्रतिबिब",text,OTHER,science
+उडिपी रामचंद्र राव,जन्म,"10 मार्च 1932अदामरु, कर्नाटक, भारत",date,OTHER,science
+उडिपी रामचंद्र राव,राष्ट्रीयता,भारतीय,text,OTHER,science
+उडिपी रामचंद्र राव,संस्थान,"भारतीय अन्तरिक्ष अनुसन्धान संगठनभौतिक अनुसन्धान प्रयोगशालाजवाहरलाल नेहरू प्लैनेटोरियम, बंगलुरु",organization,ORGANIZATION,science
+उडिपी रामचंद्र राव,मृत्यु,"24 जुलाई 2017 (आयुः 85 वर्ष)इन्दिरानगर, बंगलुरु",date,OTHER,science
+उडिपी रामचंद्र राव,क्षेत्र,अन्तरिक्ष विज्ञान तथा उपग्रह प्रौद्योगिकी,text,OTHER,science
+उडिपी रामचंद्र राव,प्रसिद्धि,भारतीय अन्तरिक्ष कार्यक्रम,text,OTHER,science
+उडिपी रामचंद्र राव,उल्लेखनीय सम्मान,पद्मभूषण (1976) पद्मविभूषण (2017),organization,ORGANIZATION,science
+उपेन्द्रनाथ ब्रह्मचारी,जन्म,"19 दिसम्बर 1873जमालपुर, बिहार, ब्रितानी भारत",date,OTHER,science
+उपेन्द्रनाथ ब्रह्मचारी,शिक्षा,कोलकाता विश्वविद्यालय,organization,ORGANIZATION,science
+उपेन्द्रनाथ ब्रह्मचारी,मृत्यु,6 फ़रवरी 1946 (उम्र 72 वर्ष),date,OTHER,science
+उबैद सिद्दिकी,जन्म,"7 जनवरी 1932बस्ती, उत्तर प्रदेश",date,OTHER,science
+उबैद सिद्दिकी,नागरिकता,"भारत, ब्रिटिश राज, भारतीय अधिराज्य",place,LOCATION,science
+उबैद सिद्दिकी,शिक्षा,"ग्लासगो विश्वविद्यालय, अलीगढ़ मुस्लिम विश्वविद्यालय, टाटा मूलभूत अनुसंधान संस्थान",organization,ORGANIZATION,science
+उबैद सिद्दिकी,पेशा,जीवविज्ञानी,text,OTHER,science
+उबैद सिद्दिकी,मौत,26 जुलाई 2013 बेंगलुरु,date,OTHER,science
+ए एस किरण कुमार,आवास,भारत,place,LOCATION,science
+ए एस किरण कुमार,राष्ट्रीयता,भारतीय,text,OTHER,science
+ए एस किरण कुमार,संस्थान,"अंतरिक्ष अनुप्रयोग केंद्र, अहमदाबाद, इसरो",organization,ORGANIZATION,science
+ए एस किरण कुमार,क्षेत्र,अंतरिक्ष अनुसंधान,text,OTHER,science
+ए एस किरण कुमार,प्रसिद्धि,मंगलयान,text,OTHER,science
+एम॰ एस॰ स्वामीनाथन,जन्म,7 अगस्त 1925 कुंभकोणम,date,OTHER,science
+एम॰ एस॰ स्वामीनाथन,राष्ट्रीयता,भारत,place,LOCATION,science
+एम॰ एस॰ स्वामीनाथन,कहाँ पढे,कैम्ब्रिज विश्वविद्यालयकेरल विश्वविद्यालयमद्रास विश्वविद्यालय,organization,ORGANIZATION,science
+एम॰ एस॰ स्वामीनाथन,व्यवसाय,कृषि वैज्ञानिक,text,OTHER,science
+एम॰ एस॰ स्वामीनाथन,जीवनसाथी,मीना स्वामीनाथन,person,PERSON,science
+एम॰ एस॰ स्वामीनाथन,मृत्यु,28 सितंबर 2023 (आयु 98 वर्ष)चेन्नई,date,OTHER,science
+एम॰ एस॰ स्वामीनाथन,प्रसिद्ध हैं,उच्च उत्पादन वाले गेंहू की प्रजाति का विकास करने के लिए,text,OTHER,science
+एस के शिवकुमार,जन्म,1953मैसूर,place,LOCATION,science
+एस के शिवकुमार,मौत,13 अप्रैल 2019 बेंगलुरु,date,OTHER,science
+एस के शिवकुमार,मौत की वजह,पीलिया,text,OTHER,science
+एस के शिवकुमार,संगठन,भारतीय अंतरिक्ष अनुसंधान संगठन,organization,ORGANIZATION,science
+एस के शिवकुमार,नागरिकता,भारत,place,LOCATION,science
+एस के शिवकुमार,शिक्षा,"भारतीय विज्ञान संस्थान, बेंगलूरु",place,LOCATION,science
+एस के शिवकुमार,पेशा,"अभियन्ता, वैज्ञानिक",text,OTHER,science
+एस ढिल्लों रिप्ले,जन्म,"२० सितम्बर १९१३न्यूयॉर्क नगर, संयुक्त राज्य अमेरिका",date,OTHER,science
+एस ढिल्लों रिप्ले,राष्ट्रीयता,अमेरिकी,text,OTHER,science
+एस ढिल्लों रिप्ले,शिक्षा,"येल विश्वविद्यालय, कोलंबिया विश्वविद्यालय, हार्वर्ड विश्वविद्यालय",organization,ORGANIZATION,science
+एस ढिल्लों रिप्ले,प्रसिद्धि,भारतीय उपमहाद्वीप के पक्षियों पर शोध कार्य,place,LOCATION,science
+एस ढिल्लों रिप्ले,मृत्यु,"मार्च 12, 2001 (उम्र 87 वर्ष)वॉशिंगटन डी॰ सी॰",date,OTHER,science
+एस ढिल्लों रिप्ले,क्षेत्र,पक्षीविज्ञान,text,OTHER,science
+एस ढिल्लों रिप्ले,उल्लेखनीय सम्मान,"प्रेसिडेंशियल मेडल ऑफ फ्रीडम, १९८५",text,OTHER,science
+ए॰ पी॰ जे॰ अब्दुल कलाम,प्रधान मंत्री,अटल बिहारी वाजपयीमनमोहन सिंह,person,PERSON,science
+ए॰ पी॰ जे॰ अब्दुल कलाम,जन्म,"15 अक्टूबर 1931धनुषकोडी, रामेश्वरम, रामनाथपुरम ज़िला, ब्रिटिश भारत (वर्तमान तमिल नाडु, भारत)",date,OTHER,science
+ए॰ पी॰ जे॰ अब्दुल कलाम,विद्या अर्जन,"सेंट जोसेफ कॉलेज, तिरुचिरापल्लीमद्रास इंस्टीट्यूट ऑफ टेक्नोलॉजी",organization,ORGANIZATION,science
+ए॰ पी॰ जे॰ अब्दुल कलाम,पेशा,"प्राध्यापक, लेखक, वैज्ञानिकवैमानिक अभियान्त्रिकी",text,OTHER,science
+ए॰ पी॰ जे॰ अब्दुल कलाम,उपराष्ट्रपति,कृष्ण कान्तभैरोंसिंह शेखावत,person,PERSON,science
+ए॰ पी॰ जे॰ अब्दुल कलाम,पूर्व अधिकारी,के॰ आर॰ नारायणन,person,PERSON,science
+ए॰ पी॰ जे॰ अब्दुल कलाम,उत्तराधिकारी,प्रतिभा देवीसिंह पाटिल,person,PERSON,science
+ए॰ पी॰ जे॰ अब्दुल कलाम,मृत्यु,"27 जुलाई 2015( 2015-07-27) (उम्र 83 वर्ष)भारतीय प्रबंधन संस्थान, शिलांग, शिलोंग, मेघालय, भारत",date,OTHER,science
+कृष्णास्वामी कस्तूरीरंगन,जन्म,"24 अक्टूबर 1940 एर्नाकुलम, केरल",date,OTHER,science
+कृष्णास्वामी कस्तूरीरंगन,आवास,भारत,place,LOCATION,science
+कृष्णास्वामी कस्तूरीरंगन,राष्ट्रीयता,भारतीय,text,OTHER,science
+कृष्णास्वामी कस्तूरीरंगन,संस्थान,"नेशनल इंस्टीट्यूट ऑफ एडवांस्ड स्टडीज के, भारतीय अंतरिक्ष अनुसंधान संगठन",organization,ORGANIZATION,science
+कृष्णास्वामी कस्तूरीरंगन,क्षेत्र,"खगोल विज्ञान / अंतरिक्ष अनुसंधान सहित विज्ञान, प्रौद्योगिकी और अनुप्रयोग",text,OTHER,science
+कृष्णास्वामी कस्तूरीरंगन,प्रसिद्धि,भारत के अंतरिक्ष कार्यक्रम के लिए अग्रणी योगदान,place,LOCATION,science
+कांजिवरम श्रीरंगचारी शेषाद्रि,जन्म,कांजिवरम श्रीरंगचारी शेषाद्रि29 फ़रवरी 1932 (आयु 94),date,OTHER,science
+कांजिवरम श्रीरंगचारी शेषाद्रि,नागरिकता,भारत,place,LOCATION,science
+कांजिवरम श्रीरंगचारी शेषाद्रि,राष्ट्रीयता,भारतीय,text,OTHER,science
+कांजिवरम श्रीरंगचारी शेषाद्रि,संस्थान,चेन्नै गणित संस्थान,organization,ORGANIZATION,science
+कांजिवरम श्रीरंगचारी शेषाद्रि,क्षेत्र,गणित,text,OTHER,science
+कांजिवरम श्रीरंगचारी शेषाद्रि,उल्लेखनीय सम्मान,"शांति स्वरूप भटनागर पुरस्कार पद्मभूषण, रॉयल सोसायटी के फेल्लो",organization,ORGANIZATION,science
+कालपति रामकृष्ण रामनाथन,जन्म,28 फ़रवरी 1893,date,OTHER,science
+कालपति रामकृष्ण रामनाथन,आवास,अहमदाबाद,place,LOCATION,science
+कालपति रामकृष्ण रामनाथन,शिक्षा,"मद्रास विश्वविद्यालय, प्रेसीडेंसी कालिज",organization,ORGANIZATION,science
+कालपति रामकृष्ण रामनाथन,पेशा,भौतिक विज्ञानी,text,OTHER,science
+कालपति रामकृष्ण रामनाथन,मौत,31 दिसम्बर 1984,date,OTHER,science
+कालपति रामकृष्ण रामनाथन,नागरिकता,"भारत, भारतीय अधिराज्य",place,LOCATION,science
+कालपति रामकृष्ण रामनाथन,संगठन,भारत मौसम विज्ञान विभाग,organization,ORGANIZATION,science
+कालपति रामकृष्ण रामनाथन,धर्म,हिन्दू धर्म,text,OTHER,science
+अनिल जनविजय,जन्म,"अनिल कुमार जैन28 जुलाई 1957 (आयु 68)भूड़, बरेली",date,OTHER,literature
+अनिल जनविजय,व्यवसाय,"कवि, लेखक और अनुवादक",text,OTHER,literature
+अनिल जनविजय,राष्ट्रीयता,भारतीय,text,OTHER,literature
+अनिल जनविजय,शैली,"कविता, कहानी",text,OTHER,literature
+अनिल जनविजय,विषय,साहित्य,text,OTHER,literature
+अरविन्द श्रीवास्तव,जन्म,"०२ जनवरी १९६४मधेपुरा, बिहार, भारत",date,OTHER,literature
+अरविन्द श्रीवास्तव,व्यवसाय,स्वतंत्र लेखक,text,OTHER,literature
+अरविन्द श्रीवास्तव,भाषा,हिन्दी,text,OTHER,literature
+अलका सरावगी,जन्म,"17 नवम्बर 1960 (आयु 65)कोलकाता, पश्चिम बंगाल, (भारत)",date,OTHER,literature
+अलका सरावगी,राष्ट्रीयता,भारतीय,text,OTHER,literature
+अलका सरावगी,पेशा,कथाकार और उपन्यासकार,text,OTHER,literature
+अलका सरावगी,प्रसिद्धि का कारण,'कलिकथा वाया बायपास',text,OTHER,literature
+अशोक वाजपेयी,जन्म,1941 (आयु 84-85),date,OTHER,literature
+अशोक वाजपेयी,भाषा,हिंदी,text,OTHER,literature
+अशोक वाजपेयी,उल्लेखनीय पुरस्कार,साहित्य अकादमी पुरस्कार (1994),text,OTHER,literature
+इन्दिरा दाँगी,जन्म,"१३ फ़रवरी, १९८०दतिया मध्य प्रदेश, भारत",date,OTHER,literature
+इन्दिरा दाँगी,भाषा,हिन्दी,text,OTHER,literature
+इन्दिरा दाँगी,उल्लेखनीय रचनाएँ,"हवेली सनातनपुर, एक सौ पचास प्रेमिकाएँ, शुक्रिया इमरान साहब, रानी कमलापति, रपटिले राजपथ",person,PERSON,literature
+इन्दिरा दाँगी,उल्लेखनीय पुरस्कार,साहित्य एकादमी युवा पुरस्कार और ज्ञानपिठ नवलेखन अनुशंसा पुरस्कार से विभूषित,organization,ORGANIZATION,literature
+इन्दिरा दाँगी,राष्ट्रीयता,भारतीय,text,OTHER,literature
+इन्दिरा दाँगी,शैली,गद्य,text,OTHER,literature
+इन्दिरा दाँगी,विषय,"कहानी, उपन्यास नाटक",text,OTHER,literature
+इन्द्र विद्यावाचस्पति,चुनाव-क्षेत्र,उत्तर प्रदेश,place,LOCATION,literature
+इन्द्र विद्यावाचस्पति,जन्म,8 नवम्बर 1889,date,OTHER,literature
+इन्द्र विद्यावाचस्पति,राजनीतिक दल,भारतीय राष्ट्रीय कांग्रेस,organization,ORGANIZATION,literature
+इन्द्र विद्यावाचस्पति,मृत्यु,24 अगस्त 1960 (उम्र 70 वर्ष),date,OTHER,literature
+इन्द्र विद्यावाचस्पति,जीवन संगी,चन्द्रावती,place,LOCATION,literature
+एलिस एक्का,जन्म,"एलिस ख्रिस्तयानी पूर्ति8 सितम्बर 1917 (आयु 108)लाल सिरम टोली, रांची, झारखंड, भारत",date,OTHER,literature
+एलिस एक्का,व्यवसाय,शिक्षा और लेखक,text,OTHER,literature
+एलिस एक्का,साहित्यिक आंदोलन,झारखंड आंदोलन,place,LOCATION,literature
+एलिस एक्का,उल्लेखनीय रचनाएँ,'एलिस एक्का की कहानियां' (2015),person,PERSON,literature
+एलिस एक्का,मृत्यु,"5 जुलाई 1978रांची, झारखंड",date,OTHER,literature
+एलिस एक्का,राष्ट्रीयता,भारतीय,text,OTHER,literature
+एलिस एक्का,काल,आधुनिक काल (1940-1978),text,OTHER,literature
+एलिस एक्का,शैली,"ऑरेचर, दर्शन, कहानी, अनुवाद",text,OTHER,literature
+कबीर,जन्म,"विक्रमी संवत १४५५ (सन १३९८ ई ० )वाराणसी, (हाल में उत्तर प्रदेश, भारत)",place,LOCATION,literature
+कबीर,अन्य नाम,"कबीरदास,कबीर साहेब",person,PERSON,literature
+कबीर,काल,भक्ति काल,text,OTHER,literature
+कबीर,मृत्यु,"विक्रमी संवत १५५१ (सन १४९४ ई ० )मगहर, (हाल में उत्तर प्रदेश, भारत)",place,LOCATION,literature
+कबीर,पेशा,"कवि, भक्त, सूत कातकर कपड़ा बनाना",person,PERSON,literature
+कबीर,उल्लेखनीय रचना(एँ),"बीजक ""साखी ,सबद, रमैनी""",text,OTHER,literature
+कबीर,आंदोलन,भक्ति आंदोलन,text,OTHER,literature
+काशीप्रसाद जायसवाल,जन्म,27 नवम्बर 1881मिर्ज़ापुर,date,OTHER,literature
+काशीप्रसाद जायसवाल,नागरिकता,ब्रिटिश राज,place,LOCATION,literature
+काशीप्रसाद जायसवाल,शिक्षा,इलाहाबाद विश्वविद्यालय,organization,ORGANIZATION,literature
+काशीप्रसाद जायसवाल,पेशा,इतिहासकार,text,OTHER,literature
+काशीप्रसाद जायसवाल,मौत,4 अगस्त 1937 पटना,date,OTHER,literature
+कुँवरपाल सिंह,जन्म,"१९३८कैलोरा ग्राम, हाथरस जिला, उ.प्र",place,LOCATION,literature
+कुँवरपाल सिंह,मृत्यु,"८ नवंबर २००९अलीगढ़, उ.प्र",date,OTHER,literature
+कुँवरपाल सिंह,पेशा,"विद्वान, संपादक, लेखक और साहित्यकार",text,OTHER,literature
+कुँवरपाल सिंह,भाषा,हिन्दी,text,OTHER,literature
+कुँवरपाल सिंह,राष्ट्रीयता,भारतीय,text,OTHER,literature
+अरुणाचल प्रदेश,देश,भारत,place,LOCATION,geography
+अरुणाचल प्रदेश,केन्द्र-शासित प्रदेश,21 जनवरी 1972,date,OTHER,geography
+अरुणाचल प्रदेश,• सभा,अरुणाचल प्रदेश सरकार,organization,ORGANIZATION,geography
+अरुणाचल प्रदेश,• राज्यपाल,"लेफ्टिनेंट जनरल कैवल्य त्रिविक्रम परनाइक, पीवीएसएम, यूवाईएसएम, वाईएसएम (सेवानिवृत्त)",person,PERSON,geography
+अरुणाचल प्रदेश,• कुल,"13,83,727",numeric,OTHER,geography
+अरुणाचल प्रदेश,क्षेत्र पद,14वां,text,OTHER,geography
+अरुणाचल प्रदेश,राज्य का दर्जा,20 फ़रवरी 1987,date,OTHER,geography
+अरुणाचल प्रदेश,राजधानी,ईटानगर,place,LOCATION,geography
+असम,देश,भारत,place,LOCATION,geography
+असम,स्थापना,26 जनवरी 1950,date,OTHER,geography
+असम,• सभा,असम सरकार,organization,ORGANIZATION,geography
+असम,• राज्यपाल,जगदीश मुखी,person,PERSON,geography
+असम,• कुल,₹3.74 लाख करोड़ (US$47 बिलियन),text,OTHER,geography
+असम,साक्षरता (2011),72.19%,numeric,OTHER,geography
+असम,क्षेत्र,पूर्वोत्तर भारत,place,LOCATION,geography
+असम,राजधानी,दिसपुर,place,LOCATION,geography
+आन्ध्र प्रदेश,देश,भारत,place,LOCATION,geography
+आन्ध्र प्रदेश,गठन,1 नवंबर 1956,date,OTHER,geography
+आन्ध्र प्रदेश,• सभा,आंध्र प्रदेश सरकार,organization,ORGANIZATION,geography
+आन्ध्र प्रदेश,• राज्यपाल,एस. अब्दुल नजीर,person,PERSON,geography
+आन्ध्र प्रदेश,• कुल,₹11.33837 trillion (US$165.54 अरब),text,OTHER,geography
+आन्ध्र प्रदेश,क्षेत्र,दक्षिण भारत,place,LOCATION,geography
+आन्ध्र प्रदेश,राजधानी,अमरावती,place,LOCATION,geography
+आन्ध्र प्रदेश,सबसे बड़ा शहर,विशाखपटनम,place,LOCATION,geography
+उत्तर प्रदेश,देश,भारत,place,LOCATION,geography
+उत्तर प्रदेश,राज्य का दर्जा,24 जनवरी 1950,date,OTHER,geography
+उत्तर प्रदेश,• सभा,उत्तर प्रदेश सरकार,organization,ORGANIZATION,geography
+उत्तर प्रदेश,• राज्यपाल,आनंदीबेन पटेल,person,PERSON,geography
+उत्तर प्रदेश,• कुल,₹1.9 अरब(चौथा स्थान),text,OTHER,geography
+उत्तर प्रदेश,साक्षरता (2011),67.68%,numeric,OTHER,geography
+उत्तर प्रदेश,क्षेत्र,उत्तर भारत,place,LOCATION,geography
+उत्तर प्रदेश,राजधानी और सबसे बड़ा शहर,लखनऊ,place,LOCATION,geography
+उत्तराखण्ड,देश,भारत,place,LOCATION,geography
+उत्तराखण्ड,गठन,9 नवंबर 2000,date,OTHER,geography
+उत्तराखण्ड,• सभा,उत्तराखण्ड सरकार,organization,ORGANIZATION,geography
+उत्तराखण्ड,• राज्यपाल,गुरमीत सिंह,person,PERSON,geography
+उत्तराखण्ड,• राज्य,"1,00,86,292",numeric,OTHER,geography
+उत्तराखण्ड,क्षेत्र पद,19वाँ,text,OTHER,geography
+उत्तराखण्ड,क्षेत्र,उत्तर भारत,place,LOCATION,geography
+उत्तराखण्ड,राजधानी,भराड़ीसैंणदेहरादून (शीत),place,LOCATION,geography
+ओडिशा,देश,भारत,place,LOCATION,geography
+ओडिशा,गठन,1 अप्रैल 1936,date,OTHER,geography
+ओडिशा,• सभा,ओड़िशा सरकार,organization,ORGANIZATION,geography
+ओडिशा,• राज्यपाल,कमभमपति हरिबाबू,person,PERSON,geography
+ओडिशा,• कुल,₹5.86 trillion (US$85.56 अरब),text,OTHER,geography
+ओडिशा,साक्षरता,73.45%,numeric,OTHER,geography
+ओडिशा,क्षेत्र,पूर्व भारत,place,LOCATION,geography
+ओडिशा,राजधानी,भुवनेश्वर,place,LOCATION,geography
+केरल,देश,भारत,place,LOCATION,geography
+केरल,राज्य का दर्जा,०१ नवंबर 1956,date,OTHER,geography
+केरल,• सभा,केरल सरकार,organization,ORGANIZATION,geography
+केरल,• राज्यपाल,आरिफ़ मोहम्मद ख़ान,person,PERSON,geography
+केरल,• राज्य,"3,51,56,007",numeric,OTHER,geography
+केरल,क्षेत्र पद,21वां,text,OTHER,geography
+केरल,क्षेत्र,दक्षिण भारत,place,LOCATION,geography
+केरल,राजधानी,तिरुवनंतपुरम,place,LOCATION,geography
+गुजरात,देश,भारत,place,LOCATION,geography
+गुजरात,गठन,1 मई 1960,date,OTHER,geography
+गुजरात,• सभा,गुजरात सरकार,organization,ORGANIZATION,geography
+गुजरात,• राज्यपाल,आचार्य देवव्रत,person,PERSON,geography
+गुजरात,• कुल,₹19.44 trillion (US$283.82 अरब),text,OTHER,geography
+गुजरात,साक्षरता (2017),83.4%,numeric,OTHER,geography
+गुजरात,क्षेत्र,पश्चिम भारत,place,LOCATION,geography
+गुजरात,राजधानी,गाँधीनगर,place,LOCATION,geography
+गोर्खालैंड,देश,भारत,place,LOCATION,geography
+गोर्खालैंड,• आधिकारिक,नेपाली,text,OTHER,geography
+गोर्खालैंड,राज्य,गोरखालैंड,place,LOCATION,geography
+गोर्खालैंड,प्रस्तावित राजधानी,दार्जीलिंग,place,LOCATION,geography
+जम्मू और कश्मीर,राजधानी,श्रीनगर (मई-अक्टूबर) जम्मू (नवम्बर-अप्रैल),date,OTHER,geography
+जम्मू और कश्मीर,• निर्देशांक,34°00′N 76°30′E / 34.0°N 76.5°E / 34.0; 76.5,text,OTHER,geography
+जम्मू और कश्मीर,• 1954-1965 सदर-ए-रियासत के रूप में; 1965-1967,कर्ण सिंह (पहले),person,PERSON,geography
+जम्मू और कश्मीर,विधायिका,जम्मू और कश्मीर विधानमंडल,organization,ORGANIZATION,geography
+जम्मू और कश्मीर,• 2018-2019,सत्यपाल मलिक (अंतिम),person,PERSON,geography
+जम्मू और कश्मीर,• 1947-1948 प्रधानमंत्री के रूप में,मेहरचंद महाजन (पहले),person,PERSON,geography
+जम्मू और कश्मीर,• 2016-2018,महबूबा मुफ़्ती (अंतिम),person,PERSON,geography
+जम्मू और कश्मीर,• उच्च सदन,जम्मू और कश्मीर विधान परिषद (36 सीटे),organization,ORGANIZATION,geography
+झारखण्ड,देश,भारत,place,LOCATION,geography
+झारखण्ड,गठन,15 नवंबर 2000,date,OTHER,geography
+झारखण्ड,• सभा,झारखण्ड सरकार,organization,ORGANIZATION,geography
+झारखण्ड,• राज्यपाल,संतोष गंगवार,person,PERSON,geography
+झारखण्ड,• कुल,₹3.83 लाख करोड़ (US$48 बिलियन),text,OTHER,geography
+झारखण्ड,क्षेत्र,पूर्व भारत,place,LOCATION,geography
+झारखण्ड,राजधानी,राँची,place,LOCATION,geography
+झारखण्ड,उपराजधानीसबसे बड़ा शहर,दुमकाजमशेदपुर,place,LOCATION,geography
+ढीढ़स,देश,भारत,place,LOCATION,geography
+ढीढ़स,• प्रणाली,लोकतांत्रिक,text,OTHER,geography
+ढीढ़स,राज्य,राजस्थान,place,LOCATION,geography
+ढीढ़स,राजस्थान,बालोतरा जिला,place,LOCATION,geography
+ढीढ़स,• आधिकारीक,"हिन्दी, मारवाड़ी",text,OTHER,geography
+ढीढ़स,समय मण्डल,भारतीय मानक समय (यूटीसी+5:30),text,OTHER,geography
+ढीढ़स,निकटतम नगर,"जोधपुर, बालोतरा",place,LOCATION,geography
+तमिल नाडु,देश,भारत,place,LOCATION,geography
+तमिल नाडु,गठन,26 जनवरी 1960,date,OTHER,geography
+तमिल नाडु,• सभा,तमिल नाडु सरकार,organization,ORGANIZATION,geography
+तमिल नाडु,• राज्यपाल,रविन्द्र नारायण रवि,person,PERSON,geography
+तमिल नाडु,• विधानमण्डल,एकसदनीय (234 सीटें),text,OTHER,geography
+तमिल नाडु,साक्षरता (2017),82.9%,numeric,OTHER,geography
+तमिल नाडु,क्षेत्र,दक्षिण भारत,place,LOCATION,geography
+तमिल नाडु,राजधानी और सबसे बड़ा शहर,चेन्नई,place,LOCATION,geography
+तेलंगाना,देश,भारत,place,LOCATION,geography
+तेलंगाना,गठन,2 जून 2014,date,OTHER,geography
+तेलंगाना,• सभा,तेलंगाणा सरकार,organization,ORGANIZATION,geography
+तेलंगाना,• राज्यपाल,तमिलिसै सौंदरराजन,person,PERSON,geography
+तेलंगाना,• राज्य,"3,50,03,674",numeric,OTHER,geography
+तेलंगाना,क्षेत्र पद,11वाँ,text,OTHER,geography
+तेलंगाना,क्षेत्र,दक्षिण भारत,place,LOCATION,geography
+तेलंगाना,राजधानी और सबसे बड़ा शहर,हैदराबाद,place,LOCATION,geography
+नागालैण्ड,देश,भारत,place,LOCATION,geography
+नागालैण्ड,स्थापना,1 दिसंबर 1963†,date,OTHER,geography
+नागालैण्ड,• राज्यपाल,जगदीश मुखी,person,PERSON,geography
+नागालैण्ड,• उप मुख्यमंत्री,यानथुंगो पैटन (भाजपा),organization,ORGANIZATION,geography
+नागालैण्ड,• विधायिका,एकसदनीय (60 सीट),text,OTHER,geography
+नागालैण्ड,• कुल,"19,78,502",numeric,OTHER,geography
+नागालैण्ड,राजधानी,कोहिमा,place,LOCATION,geography
+नागालैण्ड,सबसे बड़ा शहर,डिमापुर,place,LOCATION,geography
+पंजाब (भारत),देश,भारत,place,LOCATION,geography
+पंजाब (भारत),गठन,1 नवंबर 1966,date,OTHER,geography
+पंजाब (भारत),• सभा,पंजाब सरकार,organization,ORGANIZATION,geography
+पंजाब (भारत),• राज्यपाल,गुलाब चंद कटारिया,person,PERSON,geography
+पंजाब (भारत),• कुल,₹54.2 खरब,text,OTHER,geography
+पंजाब (भारत),साक्षरता (2011),76.68%,numeric,OTHER,geography
+पंजाब (भारत),क्षेत्र,उत्तर भारत,place,LOCATION,geography
+पंजाब (भारत),राजधानी,चंडीगढ़†,place,LOCATION,geography
+पश्चिम बंगाल,देश,भारत,place,LOCATION,geography
+पश्चिम बंगाल,स्थापना,1 नवंबर 1956,date,OTHER,geography
+पश्चिम बंगाल,• सभा,पश्चिम बंगाल सरकार,organization,ORGANIZATION,geography
+पश्चिम बंगाल,• राज्यपाल,ल गणेशन,person,PERSON,geography
+पश्चिम बंगाल,• कुल,"9,12,76,115",numeric,OTHER,geography
+पश्चिम बंगाल,क्षेत्र पद,13वाँ,text,OTHER,geography
+पश्चिम बंगाल,क्षत्र,पूर्व भारत,place,LOCATION,geography
+पश्चिम बंगाल,राजधानी और सबसे बड़ा शहर,कोलकाता,place,LOCATION,geography
+बिहार,देश,भारत,place,LOCATION,geography
+बिहार,गठन,22 मार्च 1912,date,OTHER,geography
+बिहार,• सभा,बिहार सरकार,organization,ORGANIZATION,geography
+बिहार,• राज्यपाल,आरिफ़ मोहम्मद ख़ान,person,PERSON,geography
+बिहार,• कुल,"13,07,25,310",numeric,OTHER,geography
+बिहार,क्षेत्र पद,12वाँ,text,OTHER,geography
+बिहार,विभाग,पूर्व भारत,place,LOCATION,geography
+बिहार,पहले था,बिहार प्रांत,place,LOCATION,geography
+भारत के राज्य तथा केन्द्र-शासित प्रदेश,श्रेणी,संघबद्ध राज्य,text,OTHER,geography
+भारत के राज्य तथा केन्द्र-शासित प्रदेश,स्थान,भारत गणराज्य,place,LOCATION,geography
+भारत के राज्य तथा केन्द्र-शासित प्रदेश,सरकार,"राज्य सरकार, संघीय सरकार (केन्द्र शासित प्रदेश)",organization,ORGANIZATION,geography
+भारत के राज्य तथा केन्द्र-शासित प्रदेश,संख्या,28 राज्य8 केन्द्रशासित प्रदेश,place,LOCATION,geography
+भारत के राज्य तथा केन्द्र-शासित प्रदेश,उपखंड,"ज़िले, क्षेत्र",text,OTHER,geography
+मणिपुर,देश,भारत,place,LOCATION,geography
+मणिपुर,भारत में विलय,15 अक्टूबर 1949,date,OTHER,geography
+मणिपुर,जिले,सूची 16,text,OTHER,geography
+मणिपुर,• राज्यपाल,एल ए गणेशन,person,PERSON,geography
+मणिपुर,• मुख्य मंत्री,एन बीरेन सिंह (भाजपा),organization,ORGANIZATION,geography
+मणिपुर,• कुल,"2,855,794",numeric,OTHER,geography
+मणिपुर,राजधानी,इम्फाल,place,LOCATION,geography
+मणिपुर,• विधायिका,एकसदनीय (60 सीटें),text,OTHER,geography
+मध्य प्रदेश,देश,भारत,place,LOCATION,geography
+मध्य प्रदेश,गठन,1 नवंबर 1956,date,OTHER,geography
+मध्य प्रदेश,• सभा,मध्य प्रदेश सरकार,organization,ORGANIZATION,geography
+मध्य प्रदेश,• राज्यपाल,मंगूभाई छगनभाई पटेल,person,PERSON,geography
+मध्य प्रदेश,• राज्य,"72,626,809",numeric,OTHER,geography
+मध्य प्रदेश,क्षेत्र पद,द्वितीय,text,OTHER,geography
+मध्य प्रदेश,क्षेत्र,मध्य भारत,place,LOCATION,geography
+मध्य प्रदेश,राजधानी,भोपाल,place,LOCATION,geography
+महाराष्ट्र,देश,भारत,place,LOCATION,geography
+महाराष्ट्र,गठन,1 मई 1960^ (महाराष्ट्र दिवस),date,OTHER,geography
+महाराष्ट्र,ज़िले,कुल 36,text,OTHER,geography
+महाराष्ट्र,• सभा,महाराष्ट्र सरकार,organization,ORGANIZATION,geography
+महाराष्ट्र,• राज्यपाल,आचार्य देवव्रत,person,PERSON,geography
+महाराष्ट्र,• कुल,"11,23,74,333",numeric,OTHER,geography
+महाराष्ट्र,क्षेत्र,पश्चिम भारत,place,LOCATION,geography
+महाराष्ट्र,राजधानियाँ,मुंबईनागपुर (शीत कालीन),place,LOCATION,geography
+मिज़ोरम,देश,भारत,place,LOCATION,geography
+मिज़ोरम,केंद्र शासित प्रदेश,21 जनवरी 1972,date,OTHER,geography
+मिज़ोरम,राजधानी,अइज़ोल,text,OTHER,geography
+मिज़ोरम,• सभा,मिज़ोरम सरकार,organization,ORGANIZATION,geography
+मिज़ोरम,• राज्यपाल,कमभमपति हरिबाबू,person,PERSON,geography
+मिज़ोरम,• कुल,"10,97,206",numeric,OTHER,geography
+मिज़ोरम,राज्य,20 फ़रवरी 1987†,date,OTHER,geography
+मिज़ोरम,सबसे बड़ा शहर,अइज़ोल,text,OTHER,geography
+मेघालय,राष्ट्र,भारत,place,LOCATION,geography
+मेघालय,स्थापना,1 april 1970†,date,OTHER,geography
+मेघालय,• विधान सभा,एकसदनीय (60 क्षेत्र),organization,ORGANIZATION,geography
+मेघालय,• संसदीय निर्वाचन क्षेत्र,राज्य सभा 1 लोक सभा 2,text,OTHER,geography
+मेघालय,• कुल,"3,212,000",numeric,OTHER,geography
+मेघालय,राजधानी,शिलांग,place,LOCATION,geography
+मेघालय,सबसे बड़ा शहर,शिलांग,place,LOCATION,geography
+मेघालय,• उच्च न्यायालय,मेघालय उच्च न्यायालय,organization,ORGANIZATION,geography
+राजस्थान,देश,भारत,place,LOCATION,geography
+राजस्थान,गठन,30 मार्च 1949,date,OTHER,geography
+राजस्थान,• सभा,राजस्थान सरकार,organization,ORGANIZATION,geography
+राजस्थान,• राज्यपाल,हरिभाऊ किशनराव बागड़े,person,PERSON,geography
+राजस्थान,• कुल,₹14.13 लाख करोड़ (US$180 बिलियन),text,OTHER,geography
+राजस्थान,साक्षरता (2011),66.1%,numeric,OTHER,geography
+राजस्थान,राजधानी,जयपुर,place,LOCATION,geography
+राजस्थान,• मुख्यमंत्री,श्री भजन लाल शर्मा (भाजपा),organization,ORGANIZATION,geography
+सिक्किम,देश,भारत,place,LOCATION,geography
+सिक्किम,संघ में प्रवेश †,16 मई 1975,date,OTHER,geography
+सिक्किम,• सभा,सिक्किम सरकार,organization,ORGANIZATION,geography
+सिक्किम,• राज्यपाल,गंगा प्रसाद,person,PERSON,geography
+सिक्किम,• कुल,"610,577",numeric,OTHER,geography
+सिक्किम,क्षेत्र पद,27वां,text,OTHER,geography
+सिक्किम,राजधानी,गान्तोक,place,LOCATION,geography
+सिक्किम,सबसे बड़ा शहर,गान्तोक,place,LOCATION,geography
+सौराष्ट्र (राज्य),राजधानी,राजकोट,place,LOCATION,geography
+सौराष्ट्र (राज्य),• बड़ौदा की समाप्ति पर,15 फरवरी 1948,date,OTHER,geography
+सौराष्ट्र (राज्य),• बम्बई राज्य में विलय,1 नवम्बर 1956,date,OTHER,geography
+हरियाणा,देश,भारत,place,LOCATION,geography
+हरियाणा,गठन,1 नवंबर 1966,date,OTHER,geography
+हरियाणा,ज़िले,23 (6 मंडल),text,OTHER,geography
+हरियाणा,• सभा,हरियाणा सरकार,organization,ORGANIZATION,geography
+हरियाणा,• राज्यपाल,आशिम कुमार घोष,person,PERSON,geography
+हरियाणा,साक्षरता,83.78%,numeric,OTHER,geography
+हरियाणा,क्षेत्र,उत्तर भारत,place,LOCATION,geography
+हरियाणा,राजधानी,चंडीगढ़†,place,LOCATION,geography
+हिमाचल प्रदेश,देश,भारत,place,LOCATION,geography
+हिमाचल प्रदेश,गठन,25 जनवरी 1971,date,OTHER,geography
+हिमाचल प्रदेश,• सभा,हिमाचल प्रदेश सरकार,organization,ORGANIZATION,geography
+हिमाचल प्रदेश,• राज्यपाल,शिव प्रताप शुक्ल,person,PERSON,geography
+हिमाचल प्रदेश,• राज्य,"6,864,602",numeric,OTHER,geography
+हिमाचल प्रदेश,क्षेत्र पद,18वाँ,text,OTHER,geography
+हिमाचल प्रदेश,क्षेत्र,उत्तर भारत,place,LOCATION,geography
+हिमाचल प्रदेश,राजधानीऔर सबसे बड़ा शहर,शिमला,place,LOCATION,geography

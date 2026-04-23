@@ -1,0 +1,54 @@
+{
+  "version": "4.0",
+  "total": 2470,
+  "splits": {
+    "train": 1819,
+    "val": 224,
+    "test": 427
+  },
+  "labels": {
+    "SUPPORTS": 882,
+    "REFUTES": 1588
+  },
+  "tools": {
+    "entity_typing": "HiNER cfilt/HiNER-original-xlm-roberta-large",
+    "lexical_semantics": "IndoWordNet via pyiwn",
+    "iwn_relations": [
+      "synonyms/lemma_names",
+      "HYPERNYMY",
+      "HYPONYMY",
+      "SIMILAR",
+      "co-hyponyms/siblings"
+    ]
+  },
+  "transformations_used": {
+    "paraphrase_corruption": 794,
+    "entity_swap": 427,
+    "numerical_mutation": 186,
+    "semantic_contrast": 181
+  },
+  "value_types": {
+    "text": 630,
+    "place": 525,
+    "date": 487,
+    "person": 426,
+    "organization": 330,
+    "numeric": 72
+  },
+  "ner_types": {
+    "OTHER": 1189,
+    "LOCATION": 525,
+    "PERSON": 426,
+    "ORGANIZATION": 330
+  },
+  "zero_negation": true,
+  "page_level_split": true,
+  "hiner_available": true,
+  "indowordnet_available": true,
+  "iwn_cache_stats": {
+    "queried": 2393,
+    "found": 1016,
+    "coverage": 0.425
+  },
+  "hardcoding": "NONE — all entity types from HiNER, all contrasts from IWN"
+}
